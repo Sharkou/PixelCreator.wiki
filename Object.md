@@ -5,7 +5,6 @@ new Object()
 ```
 
 ## Parameters
-### Parameters
 
 | Name   | Type   | Description |
 |------|--------|-------------|
@@ -18,59 +17,16 @@ new Object()
 
 ---
 
-##### PROPERTIES
-
-| Name | Type |
-|-----|------|
-| id | `string` |
-| name | `string` |
-| tag | `string` |
-| x | `number` |
-| y | `number` |
-| width | `number` |
-| height | `number` |
-| layer | `number` |
-| active | `boolean` |
-| visible | `boolean` |
-| lock | `boolean` |
-| static | `boolean` |
-| rotation | `number` |
-| scale | `Vector` |
-| childs | `Array` |
-| components | `Array` |
-
----
-
-##### METHODS
-
-| Name | Return |
-|-----|------|
-| update() | `void` |
-| draw() | `void` |
-| addComponent(component: `Object`) | `this` |
-| removeComponent(component: <code>Object</code>) | `this` |
-| addChild(child: <code>Object</code>) | `void` |
-| removeChild(child: <code>Object</code>) | `void` |
-| contain(component: <code>Object</code>) | `boolean` |
-| translate(x: <code>number</code>, y: <code>number</code>) | `void` |
-| rotate(angle: <code>number</code>) | `void` |
-| scale(scale: <code>number</code>) | `void` |
-| copy(obj: <code>Object</code>) | `void` |
-| onCollision(other: <code>Object</code>) | `void` |
-| onCollisionExit(other: <code>Object</code>) | `void` |
-| detectMouse(x: <code>number</code>, y: <code>number</code>) | `boolean` |
-| detectSide(x: <code>number</code>, y: <code>number</code>) | `string` |
-| select(ctx: <code>CanvasRenderingContext2D</code>) | `void` |
-| createImage(ctx: <code>CanvasRenderingContext2D</code>) | `Image` |
-
 ## Properties
 
-### Object.id
+```js
+Object.id
+```
 
 Get unique identifier of `Object`.
 > *Do not modify this property.*
 
-##### EXAMPLE
+#### Exemple
 
 ```js
 import { Object } from '/src/core/object.js';
