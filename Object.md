@@ -3,7 +3,7 @@ Initialize a new `Object`
 ```js
 import { Object } from '/src/core/object.js';
 
-new Object();
+const obj = new Object();
 ```
 
 ## Parameters
@@ -21,91 +21,203 @@ new Object();
 
 ## Properties
 
-### id : `string`
+### id
 
-Get `Object` unique identifier
+Get `Object` identifier : `string`
 > *Do not modify this property.*
 
 **Exemple**
 
 ```js
-let obj = new Object('New Object', 0, 0, 20, 20, 0);
-console.log(obj.id);
+const playerId = player.id;
 ```
 
 ### name
 
-Get `Object` name
+Get `Object` name : `string`
 
 **Exemple**
 
 ```js
-let particleSystem = new Object();
 particleSystem.name = 'Particle System';
+```
+
+### tag
+
+Get `Object` tag : `string`
+
+**Exemple**
+
+```js
+zombie.tag = 'enemy';
 ```
 
 ### x
 
-Get `Object` x-coordinate position
+Get `Object` x-coordinate position : `number`
 
 **Exemple**
 
 ```js
-let player = new Object();
 player.x += 1;
 ```
 
 ### y
 
-Get `Object` y-coordinate position
+Get `Object` y-coordinate position : `number`
 
 **Exemple**
 
 ```js
-let player = new Object();
 player.y += 1;
 ```
 
 ### width
 
-Get `Object` width
+Get `Object` width : `number`
 
 **Exemple**
 
 ```js
-let player = new Object();
 player.width = 200;
 ```
 
 ### height
 
-Get `Object` height
+Get `Object` height : `number`
 
 **Exemple**
 
 ```js
-let player = new Object();
 player.height = 150;
 ```
 
 ### layer
 
-Get `Object` layer (z-index)
+Get `Object` layer (z-index) : `number`
 
 **Exemple**
 
 ```js
-let player = new Object();
 player.height = 150;
 ```
 
 ### active
 
-Activate `Object`
+Get `Object` active status : `boolean`
 
 **Exemple**
 
 ```js
-let hud = new Object();
-hud.active = false;
+hud.active;
+```
+
+### visible
+
+Get `Object` visible status : `boolean`
+
+**Exemple**
+
+```js
+player.visible;
+```
+
+### lock
+
+Get `Object` locking status : `boolean`
+
+**Exemple**
+
+```js
+door.lock;
+```
+
+### static
+
+Get `Object` static status : `boolean`
+
+**Exemple**
+
+```js
+if (light.static) {
+    return;
+}
+```
+
+### rotation
+
+Get `Object` rotation degree : `Vector`
+
+**Exemple**
+
+```js
+player.target(enemy.rotation);
+```
+
+### scaling
+
+Get `Object` scaling percentage : `Vector`
+
+**Exemple**
+
+```js
+if (boss.scaling > 2) {
+    boss.changeStatus("angry");
+}
+```
+
+### childs
+
+Get `Object` childs : `Array`
+
+**Exemple**
+
+```js
+player.childs.push(new Weapon());
+```
+
+### components
+
+Get `Object` components : `Array`
+
+**Exemple**
+
+```js
+const playerName = player.components.name; // || player.components['name'];
+```
+
+---
+
+## Methods
+
+### update()
+
+`update` is called every frame if `Object` is `active`
+> *Do not modify this method.*
+
+**Exemple**
+
+```js
+import { Time } from '/src/time/time.js';
+
+export class Accelerator {
+    
+    /**
+     * Initialize the component
+     * @constructor
+     * @param {number} speed - the speed in degree
+     */
+    constructor(speed = 1) {
+        this.speed = speed;
+    }
+    
+    /**
+     * Update the component
+     * @update
+     * @param {Object} self - The container object
+     */
+    update(self) {
+        self.speed = this.speed * Time.deltaTime;
+    }
+}
 ```
