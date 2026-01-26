@@ -1,6 +1,7 @@
-Initialize a new Object.
+Initialize a new `Object`
 
 ```js
+import { Object } from '/src/core/object.js';
 new Object()
 ```
 
@@ -19,25 +20,21 @@ new Object()
 
 ## Properties
 
-```js
-Object.id
-```
+### Object.id
 
-Get unique identifier of `Object`.
+Get `Object` unique identifier
 > *Do not modify this property.*
 
 #### Exemple
 
 ```js
-import { Object } from '/src/core/object.js';
-
 let obj = new Object('New Object', 0, 0, 20, 20, 0);
 console.log(obj.id);
 ```
 
 ### Object.name
 
-Get name of `Object`
+Get `Object` name
 
 ##### EXAMPLE
 
@@ -48,9 +45,9 @@ particleSystem.name = 'Particle System';
 
 ### Object.x
 
-Get x position of `Object`
+Get `Object` x-coordinate position
 
-##### EXAMPLE
+#### Exemple
 
 ```js
 let player = new Object();
@@ -59,11 +56,55 @@ player.x += 1;
 
 ### Object.y
 
-Get y position of `Object`
+Get `Object` y-coordinate position
 
-##### EXAMPLE
+#### Exemple
 
 ```js
 let player = new Object();
 player.y += 1;
+```
+
+### Object.width
+
+Get `Object` width
+
+#### Exemple
+
+```js
+let player = new Object();
+player.width = 200;
+```
+
+### Object.height
+
+Get `Object` height
+
+#### Exemple
+
+```js
+let player = new Object();
+player.height = 150;
+```
+
+### Object.layer
+
+Get `Object` layer (z-index)
+
+#### Exemple
+
+```js
+let player = new Object();
+player.height = 150;
+```
+
+### Object.active
+
+Activate `Object`
+
+#### Exemple
+
+```js
+let hud = new Object();
+hud.active = false;
 ```
