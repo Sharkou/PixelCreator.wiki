@@ -192,7 +192,7 @@ const playerName = player.components.name; // || player.components['name'];
 
 ### update()
 
-`update` is called every frame if `Object` is `active`
+`update` is called every frame while `Object` is `active`
 > *Do not modify this method.*
 
 **Exemple**
@@ -220,4 +220,46 @@ export class Accelerator {
         self.speed = this.speed * Time.deltaTime;
     }
 }
+```
+
+### draw()
+
+`draw` is called every frame while `Object` is `visible`
+> *Do not modify this method.*
+
+**Exemple**
+
+```js
+export class Aura {
+    
+    /**
+     * Initialize the component
+     * @constructor
+     * @param {number} intensity - the intensity of aura lighting
+     */
+    constructor(intensity  = 1) {
+        this.intensity = intensity;
+    }
+    
+    /**
+     * Draw the component
+     * @draw
+     * @param {Object} self - The container object
+     */
+    draw(self) {
+        self.setAura(this.aura);
+    }
+}
+```
+
+### addComponent(component) → `void`
+
+Add the `Object` component : `Component`
+
+**Exemple**
+
+```js
+let circle = new Object();
+circle.addComponent(new Circle('#CC8844', 0.6));
+scene.add(circle);
 ```
