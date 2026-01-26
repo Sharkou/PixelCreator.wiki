@@ -158,6 +158,12 @@ player.target(enemy.rotation);
 
 Get `Object` scaling percentage : `Vector`
 
+**Parameters**
+
+| Name | Type |
+|------|------|
+| childs | `Array` |
+
 **Exemple**
 
 ```js
@@ -168,7 +174,7 @@ if (boss.scaling > 2) {
 
 ### childs
 
-Get `Object` childs : `Array`
+Get the array `Object` childs
 
 **Exemple**
 
@@ -178,7 +184,13 @@ player.childs.push(new Weapon());
 
 ### components
 
-Get `Object` components : `Array`
+Get the array `Object` components
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| components | `Array` |
 
 **Exemple**
 
@@ -252,9 +264,33 @@ export class Aura {
 }
 ```
 
-### addComponent(component) → `void`
+### addComponent()
 
-Add the `Object` component : `Component`
+Add the `Object` component
+
+**Parameters**
+
+| Name   | Type   | Return|
+|------|--------|-------------|
+| component | `component` | `void` |
+
+**Exemple**
+
+```js
+let circle = new Object();
+circle.addComponent(new Circle('#CC8844', 0.6));
+scene.add(circle);
+```
+
+### removeComponent()
+
+Remove the `Object` component
+
+**Parameters**
+
+| Name   | Type   | Return|
+|------|--------|-------------|
+| component | `component` | `void` |
 
 **Exemple**
 
