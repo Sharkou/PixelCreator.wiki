@@ -1,4 +1,4 @@
-# Pixel Creator API
+# Pixel Creator Reference
 
 ## Core
 - [Object](Object)
