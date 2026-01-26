@@ -2,7 +2,8 @@ Initialize a new `Object`
 
 ```js
 import { Object } from '/src/core/object.js';
-new Object()
+
+new Object();
 ```
 
 ## Parameters
@@ -36,7 +37,7 @@ console.log(obj.id);
 
 Get `Object` name
 
-##### EXAMPLE
+<summary>Exemple</summary>
 
 ```js
 let particleSystem = new Object();
