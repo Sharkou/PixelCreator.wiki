@@ -356,7 +356,7 @@ Add the `Object` component
 
 | Name | Type | Return |
 |------|------|--------|
-| component | `component` | `void` |
+| component | `Component` | `void` |
 
 **Exemple**
 
@@ -374,12 +374,198 @@ Remove the `Object` component
 
 | Name | Type | Return |
 |------|------|--------|
-| component | `component` | `void` |
+| component | `Component` | `void` |
+
+**Exemple**
+
+```js
+let creeper = new Object();
+creeper.removeComponent(Explode);
+```
+
+### addChild()
+
+Add child to `Object`
+
+**Parameters**
+
+| Name | Type | Return |
+|------|------|--------|
+| child | `Object` | `void` |
+
+**Exemple**
+
+```js
+let parent = new Object('Parent');
+let child = new Object('Child');
+parent.addChild(child);
+```
+
+### removeChild()
+
+Remove child from `Object`
+
+**Parameters**
+
+| Name | Type | Return |
+|------|------|--------|
+| child | `Object` | `void` |
+
+**Exemple**
+
+```js
+let parent = new Object('Parent');
+let child = new Object('Child');
+parent.addChild(child);
+parent.removeChild(child);
+```
+
+### contains()
+
+Contains the `Object` component
+
+**Parameters**
+
+| Name | Type | Return |
+|------|------|--------|
+| component | `Component` | `boolean` |
 
 **Exemple**
 
 ```js
 let circle = new Object();
-circle.addComponent(new Circle('#CC8844', 0.6));
-scene.add(circle);
+let circleComponent = new Circle();
+circle.addComponent(circleComponent);
+if (circle.contains(circleComponent)) {
+    return true;
+}
+```
+
+### translate()
+
+Translate an `Object` using coordinates (x, y)
+
+**Parameters**
+
+| Name | Type | Return |
+|------|------|--------|
+| x | `number` | `void` |
+| y | `number` | `void` |
+
+**Exemple**
+
+```js
+let player = new Object();
+player.translate(1, 0);
+```
+
+### rotate()
+
+Rotate the `Object` by angle (in degrees)
+
+**Parameters**
+
+| Name | Type | Return |
+|------|------|--------|
+| angle | `number` | `void` |
+
+**Exemple**
+
+```js
+let player = new Object();
+player.rotate(60);
+```
+
+### copy()
+
+Copy the `Object` properties
+
+**Parameters**
+
+| Name | Type | Return |
+|------|------|--------|
+| object | `Object` | `void` |
+
+**Exemple**
+
+```js
+for (let id in scene.objects) {
+    let obj = new Object();
+    obj.copy(scene.objects[id]);
+    scene.add(obj);
+}
+```
+
+### detectMouse()
+
+Detect `Mouse` hover
+
+**Parameters**
+
+| Name | Type | Return |
+|------|------|--------|
+| x | `number` | `boolean` |
+| y | `number` | `boolean` |
+
+**Exemple**
+
+```js
+if (obj.detectMouse(Mouse.x, Mouse.y)) {
+    Dnd.hovering = true;
+}
+```
+
+### detectSide()
+
+Detect the sides for resizing the editor
+
+**Parameters**
+
+| Name | Type | Return |
+|------|------|--------|
+| x | `number` | `string` |
+| y | `number` | `string` |
+
+**Exemple**
+
+```js
+if (obj.detectMouse(Mouse.x, Mouse.y)) {
+    Dnd.resize = obj.detectSide(Mouse.x, Mouse.y);
+}
+```
+
+### select()
+
+Select `Object` in editor with `Mouse`
+
+**Parameters**
+
+| Name | Type | Return |
+|------|------|--------|
+| context | `Context` | `void` |
+
+**Exemple**
+
+```js
+if (obj === scene.current && !obj.lock) {
+    obj.select(this.ctx);
+}
+```
+
+### createImage()
+
+Create image of the `Object`
+
+**Parameters**
+
+| Name | Type | Return |
+|------|------|--------|
+| context | `Context` | `Image` |
+
+**Exemple**
+
+```js
+let obj = new Object();
+obj.addComponent(new Light());
+let img = obj.createImage();
 ```
