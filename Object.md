@@ -23,8 +23,14 @@ const obj = new Object();
 
 ### id
 
-Get `Object` identifier : `string`
+Get `Object` identifier
 > *Do not modify this property.*
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| id | `string` |
 
 **Exemple**
 
@@ -34,7 +40,13 @@ const playerId = player.id;
 
 ### name
 
-Get `Object` name : `string`
+Get `Object` name
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| name | `string` |
 
 **Exemple**
 
@@ -44,7 +56,13 @@ particleSystem.name = 'Particle System';
 
 ### tag
 
-Get `Object` tag : `string`
+Get `Object` tag
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| tag | `string` |
 
 **Exemple**
 
@@ -54,7 +72,13 @@ zombie.tag = 'enemy';
 
 ### x
 
-Get `Object` x-coordinate position : `number`
+Get `Object` x-coordinate position
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| x | `number` |
 
 **Exemple**
 
@@ -64,7 +88,13 @@ player.x += 1;
 
 ### y
 
-Get `Object` y-coordinate position : `number`
+Get `Object` y-coordinate position
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| y | `number` |
 
 **Exemple**
 
@@ -74,7 +104,13 @@ player.y += 1;
 
 ### width
 
-Get `Object` width : `number`
+Get `Object` width
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| width | `number` |
 
 **Exemple**
 
@@ -84,7 +120,13 @@ player.width = 200;
 
 ### height
 
-Get `Object` height : `number`
+Get `Object` height
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| height | `number` |
 
 **Exemple**
 
@@ -94,7 +136,13 @@ player.height = 150;
 
 ### layer
 
-Get `Object` layer (z-index) : `number`
+Get `Object` layer (z-index)
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| layer | `number` |
 
 **Exemple**
 
@@ -104,7 +152,13 @@ player.height = 150;
 
 ### active
 
-Get `Object` active status : `boolean`
+Get `Object` active status
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| active | `boolean` |
 
 **Exemple**
 
@@ -114,7 +168,13 @@ hud.active;
 
 ### visible
 
-Get `Object` visible status : `boolean`
+Get `Object` visible status
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| visible | `boolean` |
 
 **Exemple**
 
@@ -124,7 +184,13 @@ player.visible;
 
 ### lock
 
-Get `Object` locking status : `boolean`
+Get `Object` locking status
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| lock | `boolean` |
 
 **Exemple**
 
@@ -134,7 +200,13 @@ door.lock;
 
 ### static
 
-Get `Object` static status : `boolean`
+Get `Object` static status
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| static | `boolean` |
 
 **Exemple**
 
@@ -146,7 +218,13 @@ if (light.static) {
 
 ### rotation
 
-Get `Object` rotation degree : `Vector`
+Get `Object` rotation degree
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| rotation | `Vector` |
 
 **Exemple**
 
@@ -156,13 +234,13 @@ player.target(enemy.rotation);
 
 ### scaling
 
-Get `Object` scaling percentage : `Vector`
+Get `Object` scaling percentage
 
 **Parameters**
 
 | Name | Type |
 |------|------|
-| childs | `Array` |
+| scaling | `Vector` |
 
 **Exemple**
 
@@ -175,6 +253,12 @@ if (boss.scaling > 2) {
 ### childs
 
 Get the array `Object` childs
+
+**Parameters**
+
+| Name | Type |
+|------|------|
+| childs | `Array` |
 
 **Exemple**
 
@@ -270,8 +354,8 @@ Add the `Object` component
 
 **Parameters**
 
-| Name   | Type   | Return|
-|------|--------|-------------|
+| Name | Type | Return |
+|------|------|--------|
 | component | `component` | `void` |
 
 **Exemple**
@@ -288,8 +372,8 @@ Remove the `Object` component
 
 **Parameters**
 
-| Name   | Type   | Return|
-|------|--------|-------------|
+| Name | Type | Return |
+|------|------|--------|
 | component | `component` | `void` |
 
 **Exemple**
