@@ -1,12 +1,11 @@
-# Object
-
 Initialize a new Object.
 
 ```js
 new Object()
 ```
 
-##### PARAMETERS
+## Parameters
+### Parameters
 
 | Name   | Type   | Description |
 |------|--------|-------------|
