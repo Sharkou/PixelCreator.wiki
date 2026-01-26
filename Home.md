@@ -1,3 +1,5 @@
+# [Guide](Guide)
+
 # API Reference
 
 ## Core
