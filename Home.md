@@ -1,6 +1,6 @@
 # [Guide](Guide)
 
-# API Reference
+# [Reference](Reference)
 
 ## Core
 - [Object](Object)
