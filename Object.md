@@ -21,89 +21,89 @@ new Object();
 
 ## Properties
 
-### Object.id
+### id : `string`
 
 Get `Object` unique identifier
 > *Do not modify this property.*
 
-#### Exemple
+**Exemple**
 
 ```js
 let obj = new Object('New Object', 0, 0, 20, 20, 0);
 console.log(obj.id);
 ```
 
-### Object.name
+### name
 
 Get `Object` name
 
-<summary>Exemple</summary>
+**Exemple**
 
 ```js
 let particleSystem = new Object();
 particleSystem.name = 'Particle System';
 ```
 
-### Object.x
+### x
 
 Get `Object` x-coordinate position
 
-#### Exemple
+**Exemple**
 
 ```js
 let player = new Object();
 player.x += 1;
 ```
 
-### Object.y
+### y
 
 Get `Object` y-coordinate position
 
-#### Exemple
+**Exemple**
 
 ```js
 let player = new Object();
 player.y += 1;
 ```
 
-### Object.width
+### width
 
 Get `Object` width
 
-#### Exemple
+**Exemple**
 
 ```js
 let player = new Object();
 player.width = 200;
 ```
 
-### Object.height
+### height
 
 Get `Object` height
 
-#### Exemple
+**Exemple**
 
 ```js
 let player = new Object();
 player.height = 150;
 ```
 
-### Object.layer
+### layer
 
 Get `Object` layer (z-index)
 
-#### Exemple
+**Exemple**
 
 ```js
 let player = new Object();
 player.height = 150;
 ```
 
-### Object.active
+### active
 
 Activate `Object`
 
-#### Exemple
+**Exemple**
 
 ```js
 let hud = new Object();
