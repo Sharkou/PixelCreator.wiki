@@ -38,7 +38,7 @@ Get `Object` identifier
 const playerId = player.id;
 ```
 
-### name
+### --- name ---
 
 Get `Object` name
 
