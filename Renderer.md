@@ -152,7 +152,7 @@ Create `Canvas` from layer
 
 | Name | Type | Description |
 |------|------|--------|
-| canvas | `HTMLCanvasElement` | `The created canvas |
+| canvas | `HTMLCanvasElement` | The created canvas |
 
 **Parameters**
 
