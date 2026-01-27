@@ -12,7 +12,7 @@ const scene = new Scene('Main Scene');
 
 | Name   | Type   | Description |
 |------|--------|-------------|
-| name | `string` | The name of the `Scene` |
+| name | `string` | The `Scene` name |
 
 ---
 
