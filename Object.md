@@ -21,7 +21,7 @@ const obj = new Object();
 
 ## Properties
 
-### id
+### `id`
 
 Get `Object` identifier
 > *Do not modify this property.*
@@ -38,7 +38,7 @@ Get `Object` identifier
 const playerId = player.id;
 ```
 
-### --- name ---
+### `name`
 
 Get `Object` name
 
@@ -54,7 +54,7 @@ Get `Object` name
 particleSystem.name = 'Particle System';
 ```
 
-### tag
+### `tag`
 
 Get `Object` tag
 
@@ -70,7 +70,7 @@ Get `Object` tag
 zombie.tag = 'enemy';
 ```
 
-### x
+### `x`
 
 Get `Object` x-coordinate position
 
@@ -86,7 +86,7 @@ Get `Object` x-coordinate position
 player.x += 1;
 ```
 
-### y
+### `y`
 
 Get `Object` y-coordinate position
 
@@ -102,7 +102,7 @@ Get `Object` y-coordinate position
 player.y += 1;
 ```
 
-### width
+### `width`
 
 Get `Object` width
 
@@ -118,7 +118,7 @@ Get `Object` width
 player.width = 200;
 ```
 
-### height
+### `height`
 
 Get `Object` height
 
@@ -134,7 +134,7 @@ Get `Object` height
 player.height = 150;
 ```
 
-### layer
+### `layer`
 
 Get `Object` layer (z-index)
 
@@ -150,7 +150,7 @@ Get `Object` layer (z-index)
 player.height = 150;
 ```
 
-### active
+### `active`
 
 Get `Object` active status
 
@@ -166,7 +166,7 @@ Get `Object` active status
 hud.active;
 ```
 
-### visible
+### `visible`
 
 Get `Object` visible status
 
@@ -182,7 +182,7 @@ Get `Object` visible status
 player.visible;
 ```
 
-### lock
+### `lock`
 
 Get `Object` locking status
 
@@ -198,7 +198,7 @@ Get `Object` locking status
 door.lock;
 ```
 
-### static
+### `static`
 
 Get `Object` static status
 
@@ -216,7 +216,7 @@ if (light.static) {
 }
 ```
 
-### rotation
+### `rotation`
 
 Get `Object` rotation degree
 
@@ -232,7 +232,7 @@ Get `Object` rotation degree
 player.target(enemy.rotation);
 ```
 
-### scaling
+### `scaling`
 
 Get `Object` scaling percentage
 
@@ -250,7 +250,7 @@ if (boss.scaling > 2) {
 }
 ```
 
-### childs
+### `childs`
 
 Get the array `Object` childs
 
@@ -266,7 +266,7 @@ Get the array `Object` childs
 player.childs.push(new Weapon());
 ```
 
-### components
+### `components`
 
 Get the array `Object` components
 
@@ -286,7 +286,7 @@ const playerName = player.components.name; // || player.components['name'];
 
 ## Methods
 
-### update()
+### `update()`
 
 `update` is called every frame while `Object` is `active`
 > *Do not modify this method.*
@@ -318,7 +318,7 @@ export class Accelerator {
 }
 ```
 
-### draw()
+### `draw()`
 
 `draw` is called every frame while `Object` is `visible`
 > *Do not modify this method.*
@@ -348,7 +348,7 @@ export class Aura {
 }
 ```
 
-### addComponent()
+### `addComponent()`
 
 Add the `Object` component
 
@@ -366,7 +366,7 @@ circle.addComponent(new Circle('#CC8844', 0.6));
 scene.add(circle);
 ```
 
-### removeComponent()
+### `removeComponent()`
 
 Remove the `Object` component
 
@@ -383,7 +383,7 @@ let creeper = new Object();
 creeper.removeComponent(Explode);
 ```
 
-### addChild()
+### `addChild()`
 
 Add child to `Object`
 
@@ -401,7 +401,7 @@ let child = new Object('Child');
 parent.addChild(child);
 ```
 
-### removeChild()
+### `removeChild()`
 
 Remove child from `Object`
 
@@ -420,7 +420,7 @@ parent.addChild(child);
 parent.removeChild(child);
 ```
 
-### contains()
+### `contains()`
 
 Contains the `Object` component
 
@@ -441,7 +441,7 @@ if (circle.contains(circleComponent)) {
 }
 ```
 
-### translate()
+### `translate()`
 
 Translate an `Object` using coordinates (x, y)
 
@@ -459,7 +459,7 @@ let player = new Object();
 player.translate(1, 0);
 ```
 
-### rotate()
+### `rotate()`
 
 Rotate the `Object` by angle (in degrees)
 
@@ -476,7 +476,7 @@ let player = new Object();
 player.rotate(60);
 ```
 
-### copy()
+### `copy()`
 
 Copy the `Object` properties
 
@@ -496,7 +496,7 @@ for (let id in scene.objects) {
 }
 ```
 
-### detectMouse()
+### `detectMouse()`
 
 Detect `Mouse` hover
 
@@ -515,7 +515,7 @@ if (obj.detectMouse(Mouse.x, Mouse.y)) {
 }
 ```
 
-### detectSide()
+### `detectSide()`
 
 Detect the sides for resizing the editor
 
@@ -534,7 +534,7 @@ if (obj.detectMouse(Mouse.x, Mouse.y)) {
 }
 ```
 
-### select()
+### `select()`
 
 Select `Object` in editor with `Mouse`
 
@@ -552,7 +552,7 @@ if (obj === scene.current && !obj.lock) {
 }
 ```
 
-### createImage()
+### `createImage()`
 
 Create image of the `Object`
 
