@@ -6,7 +6,7 @@ import { Object } from '/src/core/object.js';
 const obj = new Object();
 ```
 
-#### Parameters
+## Parameters
 
 | Name   | Type   | Description |
 |------|--------|-------------|
