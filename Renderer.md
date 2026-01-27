@@ -6,6 +6,8 @@ import { Renderer } from '/src/core/renderer.js';
 const renderer = new Renderer();
 ```
 
+---
+
 ## Parameters
 
 | Name   | Type   | Description |
@@ -163,7 +165,9 @@ Create `Canvas` from layer
 
 Initialize the `Renderer`
 
-**Return `void`**
+| Return |
+|--------|
+| `void` |
 
 **Parameters**
 
@@ -187,7 +191,9 @@ renderer.init(scene, camera);
 
 Render the `Scene`
 
-**Return `void`**
+| Return |
+|--------|
+| `void` |
 
 **Parameters**
 
@@ -209,7 +215,9 @@ function loop() {
 
 Clear the `canvas`
 
-**Return `void`**
+| Return |
+|--------|
+| `void` |
 
 **Parameters**
 
@@ -227,7 +235,9 @@ renderer.clear('#000000');
 
 Resize the `canvas`
 
-**Return `void`**
+| Return |
+|--------|
+| `void` |
 
 **Parameters**
 
