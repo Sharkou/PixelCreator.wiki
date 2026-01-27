@@ -1,0 +1,1 @@
+© 2026 Dylan "Sharkou" Audic – Pixel Creator 🚀 – [Website](https://pixelcreator.io/) | [GitHub](https://github.com/Sharkou/PixelCreator) | [Contributing](https://github.com/Sharkou/PixelCreator/blob/master/CONTRIBUTING.md) | [Discord](https://discord.gg/X8scDNX) | [License](https://github.com/Sharkou/PixelCreator/blob/master/LICENSE.md)
