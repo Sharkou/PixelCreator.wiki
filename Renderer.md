@@ -142,286 +142,104 @@ const currentRenderer = renderer.main;
 
 ## Methods
 
-### [`update()`](###update())
+### [`createCanvas()`](###createCanvas())
 
-`update` is called every frame while `Object` is `active`
-> *Do not modify this method.*
+Create `Canvas` from layer
+
+**Return**
+
+| Name | Type | Description |
+|------|------|--------|
+| canvas | `HTMLCanvasElement` | `The created canvas |
+
+**Parameters**
+
+| Name | Type | Description |
+|------|------|--------|
+| id | `string` | The `HTMLCanvasElementID` |
+| zIndex | `number` | The z-index of the `HTMLCanvasElement` |
+
+### [`init()`](###init())
+
+Initialize the `Renderer`
+
+**Return `void`**
+
+**Parameters**
+
+| Name | Type | Description |
+|------|------|--------|
+| scene | `Scene` | The renderer scene |
+| camera | `Camera` | The renderer camera |
 
 **Exemple**
 
 ```js
-import { Time } from '/src/time/time.js';
+const renderer = new Renderer(canvas.clientWidth, canvas.clientHeight, canvas);
+const scene = new Scene('Main Scene');
+const camera = new Object('Viewport', 0, 0, canvas.clientWidth, canvas.clientHeight)
+    .addComponent(new Camera('#272727'));
 
-export class Accelerator {
-    
-    /**
-     * Initialize the component
-     * @constructor
-     * @param {number} speed - the speed in degree
-     */
-    constructor(speed = 1) {
-        this.speed = speed;
-    }
-    
-    /**
-     * Update the component
-     * @update
-     * @param {Object} self - The container object
-     */
-    update(self) {
-        self.speed = this.speed * Time.deltaTime;
-    }
+renderer.init(scene, camera);
+```
+
+### [`render()`](###render())
+
+Render the `Scene`
+
+**Return `void`**
+
+**Parameters**
+
+| Name | Type | Description |
+|------|------|--------|
+| scene | `Scene` | The renderer scene |
+| camera | `Camera` | The renderer camera |
+
+**Exemple**
+
+```js
+function loop() {
+    window.requestAnimationFrame(loop);    
+    renderer.render(scene, camera);
 }
 ```
 
-### [`draw()`](###draw())
+### [`clear()`](###clear())
 
-`draw` is called every frame while `Object` is `visible`
-> *Do not modify this method.*
+Clear the `canvas`
 
-**Exemple**
-
-```js
-export class Aura {
-    
-    /**
-     * Initialize the component
-     * @constructor
-     * @param {number} intensity - the intensity of aura lighting
-     */
-    constructor(intensity  = 1) {
-        this.intensity = intensity;
-    }
-    
-    /**
-     * Draw the component
-     * @draw
-     * @param {Object} self - The container object
-     */
-    draw(self) {
-        self.setAura(this.aura);
-    }
-}
-```
-
-### [`addComponent()`](###addComponent())
-
-Add the `Object` component
+**Return `void`**
 
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| component | `Component` | `void` |
+| color | `string` | The clear color |
 
 **Exemple**
 
 ```js
-let circle = new Object();
-circle.addComponent(new Circle('#CC8844', 0.6));
-scene.add(circle);
+renderer.clear('#000000');
 ```
 
-### [`removeComponent()`](###removeComponent())
+### [`resize()`](###resize())
 
-Remove the `Object` component
+Resize the `canvas`
+
+**Return `void`**
 
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| component | `Component` | `void` |
+| width | `number` | The resize width |
+| height | `number` | The resize height |
 
 **Exemple**
 
 ```js
-let creeper = new Object();
-creeper.removeComponent(Explode);
-```
-
-### [`addChild()`](###addChild())
-
-Add child to `Object`
-
-**Parameters**
-
-| Name | Type | Return |
-|------|------|--------|
-| child | `Object` | `void` |
-
-**Exemple**
-
-```js
-let parent = new Object('Parent');
-let child = new Object('Child');
-parent.addChild(child);
-```
-
-### [`removeChild()`](###removeChild())
-
-Remove child from `Object`
-
-**Parameters**
-
-| Name | Type | Return |
-|------|------|--------|
-| child | `Object` | `void` |
-
-**Exemple**
-
-```js
-let parent = new Object('Parent');
-let child = new Object('Child');
-parent.addChild(child);
-parent.removeChild(child);
-```
-
-### [`contains()`](###contains())
-
-Contains the `Object` component
-
-**Parameters**
-
-| Name | Type | Return |
-|------|------|--------|
-| component | `Component` | `boolean` |
-
-**Exemple**
-
-```js
-let circle = new Object();
-let circleComponent = new Circle();
-circle.addComponent(circleComponent);
-if (circle.contains(circleComponent)) {
-    return true;
-}
-```
-
-### [`translate()`](###translate())
-
-Translate an `Object` using coordinates (x, y)
-
-**Parameters**
-
-| Name | Type | Return |
-|------|------|--------|
-| x | `number` | `void` |
-| y | `number` | `void` |
-
-**Exemple**
-
-```js
-let player = new Object();
-player.translate(1, 0);
-```
-
-### [`rotate()`](###rotate())
-
-Rotate the `Object` by angle (in degrees)
-
-**Parameters**
-
-| Name | Type | Return |
-|------|------|--------|
-| angle | `number` | `void` |
-
-**Exemple**
-
-```js
-let player = new Object();
-player.rotate(60);
-```
-
-### [`copy()`](###copy())
-
-Copy the `Object` properties
-
-**Parameters**
-
-| Name | Type | Return |
-|------|------|--------|
-| object | `Object` | `void` |
-
-**Exemple**
-
-```js
-for (let id in scene.objects) {
-    let obj = new Object();
-    obj.copy(scene.objects[id]);
-    scene.add(obj);
-}
-```
-
-### [`detectMouse()`](###detectMouse())
-
-Detect `Mouse` hover
-
-**Parameters**
-
-| Name | Type | Return |
-|------|------|--------|
-| x | `number` | `boolean` |
-| y | `number` | `boolean` |
-
-**Exemple**
-
-```js
-if (obj.detectMouse(Mouse.x, Mouse.y)) {
-    Dnd.hovering = true;
-}
-```
-
-### [`detectSide()`](###detectSide())
-
-Detect the sides for resizing the editor
-
-**Parameters**
-
-| Name | Type | Return |
-|------|------|--------|
-| x | `number` | `string` |
-| y | `number` | `string` |
-
-**Exemple**
-
-```js
-if (obj.detectMouse(Mouse.x, Mouse.y)) {
-    Dnd.resize = obj.detectSide(Mouse.x, Mouse.y);
-}
-```
-
-### [`select()`](###select())
-
-Select `Object` in editor with `Mouse`
-
-**Parameters**
-
-| Name | Type | Return |
-|------|------|--------|
-| context | `Context` | `void` |
-
-**Exemple**
-
-```js
-if (obj === scene.current && !obj.lock) {
-    obj.select(this.ctx);
-}
-```
-
-### [`createImage()`](###createImage())
-
-Create image of the `Object`
-
-**Parameters**
-
-| Name | Type | Return |
-|------|------|--------|
-| context | `Context` | `Image` |
-
-**Exemple**
-
-```js
-let obj = new Object();
-obj.addComponent(new Light());
-let img = obj.createImage();
+window.onresize = function() {
+    renderer.resize(canvas.clientWidth, canvas.clientHeight);
+};
 ```
