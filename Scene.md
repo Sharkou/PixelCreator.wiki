@@ -107,6 +107,8 @@ Get current `Scene`
 |------|------|
 | main | `Scene` |
 
+**Exemple**
+
 ```js
 const scene = Scene.main;
 ```
@@ -121,6 +123,8 @@ The `CanvasRenderingContext2D` of the `Renderer`
 |------|------|
 | ctx | `HTMLCanvasElement` |
 
+**Exemple**
+
 ```js
 const ctx = renderer.ctx;
 ```
@@ -134,6 +138,8 @@ Get current `Renderer`
 | Name | Type |
 |------|------|
 | main | `Renderer` |
+
+**Exemple**
 
 ```js
 const currentRenderer = renderer.main;
