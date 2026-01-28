@@ -1,4 +1,4 @@
-### [🏠 Reference](https://github.com/Sharkou/PixelCreator/wiki)
+### [🏠 Wiki](https://github.com/Sharkou/PixelCreator/wiki)
 
 ---
 
