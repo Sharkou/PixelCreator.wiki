@@ -352,6 +352,12 @@ export class Aura {
 
 Add the `Object` component
 
+**Return**
+
+| Name | Type | Description |
+|------|------|--------|
+| this | `Object` | The current object |
+
 **Parameters**
 
 | Name | Type | Return |
@@ -370,11 +376,15 @@ scene.add(circle);
 
 Remove the `Object` component
 
+| Return |
+|--------|
+| `void` |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| component | `Component` | `void` |
+| component | `Component` | The component to remove |
 
 **Exemple**
 
@@ -387,11 +397,15 @@ creeper.removeComponent(Explode);
 
 Add child to `Object`
 
+| Return |
+|--------|
+| `void` |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| child | `Object` | `void` |
+| child | `Object` | The child to add |
 
 **Exemple**
 
@@ -405,11 +419,15 @@ parent.addChild(child);
 
 Remove child from `Object`
 
+| Return |
+|--------|
+| `void` |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| child | `Object` | `void` |
+| child | `Object` | The child to remove |
 
 **Exemple**
 
@@ -424,11 +442,17 @@ parent.removeChild(child);
 
 Contains the `Object` component
 
+**Return**
+
+| Name | Type | Description |
+|------|------|--------|
+| result | `boolean` | The boolean result |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| component | `Component` | `boolean` |
+| component | `Component` | The content component |
 
 **Exemple**
 
@@ -445,12 +469,16 @@ if (circle.contains(circleComponent)) {
 
 Translate an `Object` using coordinates (x, y)
 
+| Return |
+|--------|
+| `void` |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| x | `number` | `void` |
-| y | `number` | `void` |
+| x | `number` | The x-coordinate translation of the entity |
+| y | `number` | The y-coordinate translation of the entity |
 
 **Exemple**
 
@@ -463,11 +491,15 @@ player.translate(1, 0);
 
 Rotate the `Object` by angle (in degrees)
 
+| Return |
+|--------|
+| `void` |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| angle | `number` | `void` |
+| angle | `number` | The angle in degrees |
 
 **Exemple**
 
@@ -480,11 +512,15 @@ player.rotate(60);
 
 Copy the `Object` properties
 
+| Return |
+|--------|
+| `void` |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| object | `Object` | `void` |
+| object | `Object` | The object to copy |
 
 **Exemple**
 
@@ -500,12 +536,16 @@ for (let id in scene.objects) {
 
 Detect `Mouse` hover
 
+| Name | Type | Description |
+|------|------|--------|
+| detection | `boolean` | The result of the mouse detection |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| x | `number` | `boolean` |
-| y | `number` | `boolean` |
+| x | `number` | The x mouse value |
+| y | `number` | The y mouse value |
 
 **Exemple**
 
@@ -519,12 +559,18 @@ if (obj.detectMouse(Mouse.x, Mouse.y)) {
 
 Detect the sides for resizing the editor
 
+**Return**
+
+| Name | Type | Description |
+|------|------|--------|
+| side | `string` | The detected side |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| x | `number` | `string` |
-| y | `number` | `string` |
+| x | `number` | The x mouse value |
+| y | `number` | The y mouse value |
 
 **Exemple**
 
@@ -538,11 +584,15 @@ if (obj.detectMouse(Mouse.x, Mouse.y)) {
 
 Select `Object` in editor with `Mouse`
 
+| Return |
+|--------|
+| `void` |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| context | `Context` | `void` |
+| context | `CanvasRenderingContext2D` | The current rendering context |
 
 **Exemple**
 
@@ -556,11 +606,17 @@ if (obj === scene.current && !obj.lock) {
 
 Create image of the `Object`
 
+**Return**
+
+| Name | Type | Description |
+|------|------|--------|
+| img | `Image` | The generated image |
+
 **Parameters**
 
-| Name | Type | Return |
+| Name | Type | Description |
 |------|------|--------|
-| context | `Context` | `Image` |
+| context | `CanvasRenderingContext2D` | `The current rendering context` |
 
 **Exemple**
 
