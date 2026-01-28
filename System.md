@@ -1,131 +1,401 @@
+# System
+
 Core `System` static class synchronizing the engine
 
-```js
+```javascript
 import { System } from '/src/core/system.js';
 ```
 
----
-
 ## Static Properties
 
-### [`events`](###events)
+### events
 
 Get events array
 
+| Type | Description |
+| --- | --- |
+| Object | The events dictionary |
+
+> ⚠️ Do not use this static property directly.
+
 **Exemple**
 
-```js
+```javascript
 System.events[e].push(fn); // add event listener function
 ```
-> *Do not use this static property directly.*
 
 ---
 
 ## Static Methods
 
-### [`createID()`](###createID())
+### createID()
 
 Create unique ID
 
 **Return**
 
-| Name | Type | Description |
-|------|------|--------|
-| ID | `string` | The unique ID |
+| Type | Description |
+| --- | --- |
+| string | The unique ID |
 
 **Exemple**
 
-```js
+```javascript
 let obj = new Object();
 obj.id = System.createID(); // reset ID
 ```
 
-### [`random()`](###random())
+---
+
+### random()
 
 Generate random number between a and b
 
 **Return**
 
-| Name | Type | Description |
-|------|------|--------|
-| random | `number` | The generated random number |
+| Type | Description |
+| --- | --- |
+| number | The generated random number |
 
 **Parameters**
 
 | Name | Type | Description |
-|------|------|--------|
-| a | `number` | The first number |
-| b | `number` | The second number |
+| --- | --- | --- |
+| a | number | The first number |
+| b | number | The second number |
 
 **Exemple**
 
-```js
+```javascript
 const rng = System.random(0, 10);
 ```
 
-### [`render()`](###render())
+---
 
-Render the `Scene`
+### sync()
 
-| Return |
-|--------|
-| `void` |
+Synchronize a component's properties for reactive updates
 
-**Parameters**
-
-| Name | Type | Description |
-|------|------|--------|
-| scene | `Scene` | The renderer scene |
-| camera | `Camera` | The renderer camera |
-
-**Exemple**
-
-```js
-function loop() {
-    window.requestAnimationFrame(loop);    
-    renderer.render(scene, camera);
-}
-```
-
-### [`clear()`](###clear())
-
-Clear the `canvas`
-
-| Return |
-|--------|
-| `void` |
+| Type | Description |
+| --- | --- |
+| void | |
 
 **Parameters**
 
 | Name | Type | Description |
-|------|------|--------|
-| color | `string` | The clear color |
+| --- | --- | --- |
+| object | Object | The object to sync |
+| component | Object | The component to sync (optional) |
 
 **Exemple**
 
-```js
-renderer.clear('#000000');
+```javascript
+System.sync(obj);
+System.sync(obj, component);
 ```
 
-### [`resize()`](###resize())
+---
 
-Resize the `canvas`
+### createFile()
 
-| Return |
-|--------|
-| `void` |
+Create a file
+
+**Return**
+
+| Type | Description |
+| --- | --- |
+| File | The created file |
 
 **Parameters**
 
 | Name | Type | Description |
-|------|------|--------|
-| width | `number` | The resize width |
-| height | `number` | The resize height |
+| --- | --- | --- |
+| name | string | The name of the file |
+| type | string | The MIME type |
+| path | string | The path (default: '/') |
+| data | Blob | The data (default: null) |
 
 **Exemple**
 
-```js
-window.onresize = function() {
-    renderer.resize(canvas.clientWidth, canvas.clientHeight);
-};
+```javascript
+const file = System.createFile('script.js', 'text/javascript', '/', 'console.log("Hello")');
 ```
+
+---
+
+### validate()
+
+Validate input text (blur on Enter key)
+
+| Type | Description |
+| --- | --- |
+| void | |
+
+**Parameters**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| e | HTMLElement | The element to blur |
+| event | KeyboardEvent | The keyboard event |
+
+**Exemple**
+
+```javascript
+input.addEventListener('keydown', (event) => System.validate(input, event));
+```
+
+---
+
+### dispatchEvent()
+
+Dispatch event to all listeners
+
+| Type | Description |
+| --- | --- |
+| void | |
+
+**Parameters**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| e | string | The event name |
+| data | Object | The data to pass (default: null) |
+
+**Exemple**
+
+```javascript
+System.dispatchEvent('add', obj);
+System.dispatchEvent('setProperty', { object, component, prop, value });
+```
+
+---
+
+### addEventListener()
+
+Listen to an event
+
+| Type | Description |
+| --- | --- |
+| void | |
+
+**Parameters**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| e | string | The event name |
+| fn | Function | The callback function |
+
+**Exemple**
+
+```javascript
+System.addEventListener('add', (obj) => {
+    console.log('Object added:', obj.name);
+});
+
+System.addEventListener('setProperty', ({ object, component, prop, value }) => {
+    console.log(`Property ${prop} changed to ${value}`);
+});
+```
+
+---
+
+### setIntervalX()
+
+Set interval with number of repetitions
+
+| Type | Description |
+| --- | --- |
+| void | |
+
+**Parameters**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| callback | Function | The callback function |
+| delay | number | The delay in milliseconds |
+| repetitions | number | The number of repetitions |
+
+**Exemple**
+
+```javascript
+System.setIntervalX(() => {
+    console.log('Tick!');
+}, 1000, 5); // Execute 5 times every second
+```
+
+---
+
+### include()
+
+Include a JavaScript module
+
+| Type | Description |
+| --- | --- |
+| void | |
+
+**Parameters**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| url | string | The script URL |
+
+**Exemple**
+
+```javascript
+System.include('/plugins/custom-plugin.js');
+```
+
+---
+
+### stringify()
+
+Stringify an object (including functions)
+
+**Return**
+
+| Type | Description |
+| --- | --- |
+| string | The JSON string |
+
+**Parameters**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| o | Object | The object to stringify |
+
+**Exemple**
+
+```javascript
+const json = System.stringify(obj);
+```
+
+---
+
+### parse()
+
+Parse a JSON string (including functions)
+
+**Return**
+
+| Type | Description |
+| --- | --- |
+| Object | The parsed object |
+
+**Parameters**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| o | string | The JSON string |
+
+**Exemple**
+
+```javascript
+const obj = System.parse(json);
+```
+
+---
+
+### getDate()
+
+Get current date formatted
+
+**Return**
+
+| Type | Description |
+| --- | --- |
+| string | The formatted date [YYYY-MM-DD HH:MM:SS.mmm] |
+
+**Exemple**
+
+```javascript
+console.log(System.getDate()); // [2026-01-29 14:30:45.123]
+```
+
+---
+
+### log()
+
+Log a message with blue color
+
+| Type | Description |
+| --- | --- |
+| void | |
+
+**Parameters**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| string | string | The message to log |
+
+**Exemple**
+
+```javascript
+System.log('Engine initialized');
+```
+
+---
+
+### debug()
+
+Log a debug message with green color (server prefix)
+
+| Type | Description |
+| --- | --- |
+| void | |
+
+**Parameters**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| string | string | The message to log |
+
+**Exemple**
+
+```javascript
+System.debug('Connection established');
+```
+
+---
+
+### warn()
+
+Log a warning message with yellow color
+
+| Type | Description |
+| --- | --- |
+| void | |
+
+**Parameters**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| string | string | The warning message |
+
+**Exemple**
+
+```javascript
+System.warn('Deprecated method used');
+```
+
+---
+
+## Events
+
+The following events are available in the engine:
+
+| Event | Description | Data |
+| --- | --- | --- |
+| `add` | Object added to scene | Object |
+| `remove` | Object removed from scene | Object |
+| `instantiate` | Object instantiated | Object |
+| `destroy` | Object destroyed | Object |
+| `setCurrentObject` | Selection changed | Object |
+| `addComponent` | Component added | { object, component } |
+| `removeComponent` | Component removed | { object, component } |
+| `import` | Component imported | Component |
+| `setProperty` | Property changed (local) | { object, component, prop, value } |
+| `syncProperty` | Property synchronized (network) | { object, component, prop, value } |
+
+---
+
+© 2026 Pixel Creator 🚀 – [Website](https://pixelcreator.io/) | [GitHub](https://github.com/Sharkou/PixelCreator) | [Wiki](https://github.com/Sharkou/PixelCreator/wiki) | [Contributing](https://github.com/Sharkou/PixelCreator/blob/master/CONTRIBUTING.md) | [Guide](https://github.com/Sharkou/PixelCreator/wiki/Guide) | [Discord](https://discord.gg/X8scDNX) | [License](https://github.com/Sharkou/PixelCreator/blob/master/LICENSE.md)
