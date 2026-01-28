@@ -609,7 +609,7 @@ Create image of the `Object`
 **Return**
 
 | Name | Type | Description |
-|------|------|--------|
+|---|------|--------|
 | img | `Image` | The generated image |
 
 **Parameters**
