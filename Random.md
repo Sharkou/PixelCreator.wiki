@@ -1,204 +1,270 @@
-# Random
+Initialize a seeded pseudo-random number generator
 
-Initialize a seeded pseudo-random number generator with Perlin noise support
-
-```javascript
+```js
 import { Random } from '/src/math/random.js';
 
 const rng = new Random('my-seed');
 ```
 
+---
+
 ## Parameters
 
 | Name | Type | Description |
-| --- | --- | --- |
-| seedString | string \| number | The seed string or number |
+|------|------|-------------|
+| seedString | `string` \| `number` | The seed string or number |
+
+---
 
 ## Properties
 
-### seed
+### [`seed`](###seed)
 
 The initial seed value (converted to uint32)
 
-| Name | Type |
-| --- | --- |
-| seed | number |
+**Parameters**
 
-```javascript
+| Name | Type |
+|------|------|
+| seed | `number` |
+
+**Exemple**
+
+```js
 const seed = rng.seed;
 ```
 
-### state
+### [`state`](###state)
 
 The current state of the generator
 
-| Name | Type |
-| --- | --- |
-| state | number |
+**Parameters**
 
-```javascript
+| Name | Type |
+|------|------|
+| state | `number` |
+
+**Exemple**
+
+```js
 const state = rng.state;
 ```
 
-### permutation
+### [`permutation`](###permutation)
 
 The permutation table used for Perlin noise (512 values)
 
-| Name | Type |
-| --- | --- |
-| permutation | Uint8Array |
+**Parameters**
 
-```javascript
+| Name | Type |
+|------|------|
+| permutation | `Uint8Array` |
+
+**Exemple**
+
+```js
 const perm = rng.permutation;
 ```
 
+---
+
 ## Methods
 
-### next()
+### [`next()`](###next())
 
 Generate the next pseudo-random number using Mulberry32 algorithm
 
-| Return | |
-| --- | --- |
-| number | A random float between 0 (inclusive) and 1 (exclusive) |
+**Return**
 
-```javascript
+| Name | Type | Description |
+|------|------|-------------|
+| random | `number` | A random float between 0 (inclusive) and 1 (exclusive) |
+
+**Exemple**
+
+```js
 const value = rng.next(); // 0.0 to 0.999...
 ```
 
-### int()
+### [`int()`](###int())
 
 Get a random integer between min and max (inclusive)
 
-| Return | |
-| --- | --- |
-| number | The generated random integer |
+**Return**
 
 | Name | Type | Description |
-| --- | --- | --- |
-| min | number | The minimum value (default: 0) |
-| max | number | The maximum value (default: 100) |
+|------|------|-------------|
+| randomInt | `number` | The generated random integer |
 
-```javascript
+**Parameters**
+
+| Name | Type | Description |
+|------|------|-------------|
+| min | `number` | The minimum value (default: 0) |
+| max | `number` | The maximum value (default: 100) |
+
+**Exemple**
+
+```js
 const dice = rng.int(1, 6); // 1 to 6
 const percent = rng.int(0, 100); // 0 to 100
 ```
 
-### float()
+### [`float()`](###float())
 
 Get a random float between min and max
 
-| Return | |
-| --- | --- |
-| number | The generated random float |
+**Return**
 
 | Name | Type | Description |
-| --- | --- | --- |
-| min | number | The minimum value (default: 0) |
-| max | number | The maximum value (default: 1) |
+|------|------|-------------|
+| randomFloat | `number` | The generated random float |
 
-```javascript
+**Parameters**
+
+| Name | Type | Description |
+|------|------|-------------|
+| min | `number` | The minimum value (default: 0) |
+| max | `number` | The maximum value (default: 1) |
+
+**Exemple**
+
+```js
 const value = rng.float(0, 10); // 0.0 to 10.0
 const normalized = rng.float(); // 0.0 to 1.0
 ```
 
-### chance()
+### [`chance()`](###chance())
 
 Determine if an event occurs based on probability
 
-| Return | |
-| --- | --- |
-| boolean | True if the event occurs, false otherwise |
+**Return**
 
 | Name | Type | Description |
-| --- | --- | --- |
-| probability | number | The probability from 0 to 1 (default: 0.5) |
+|------|------|-------------|
+| result | `boolean` | True if the event occurs, false otherwise |
 
-```javascript
+**Parameters**
+
+| Name | Type | Description |
+|------|------|-------------|
+| probability | `number` | The probability from 0 to 1 (default: 0.5) |
+
+**Exemple**
+
+```js
 if (rng.chance(0.25)) {
     console.log('25% chance event occurred!');
 }
 ```
 
-### pick()
+### [`pick()`](###pick())
 
 Pick a random element from an array
 
-| Return | |
-| --- | --- |
-| * | A random element from the array |
+**Return**
 
 | Name | Type | Description |
-| --- | --- | --- |
-| array | Array | The array to pick from |
+|------|------|-------------|
+| element | `*` | A random element from the array |
 
-```javascript
+**Parameters**
+
+| Name | Type | Description |
+|------|------|-------------|
+| array | `Array` | The array to pick from |
+
+**Exemple**
+
+```js
 const colors = ['red', 'green', 'blue'];
 const color = rng.pick(colors); // 'red', 'green', or 'blue'
 ```
 
-### shuffle()
+### [`shuffle()`](###shuffle())
 
 Shuffle an array in place using Fisher-Yates algorithm
 
-| Return | |
-| --- | --- |
-| Array | The shuffled array |
+**Return**
 
 | Name | Type | Description |
-| --- | --- | --- |
-| array | Array | The array to shuffle |
+|------|------|-------------|
+| array | `Array` | The shuffled array |
 
-```javascript
+**Parameters**
+
+| Name | Type | Description |
+|------|------|-------------|
+| array | `Array` | The array to shuffle |
+
+**Exemple**
+
+```js
 const cards = [1, 2, 3, 4, 5];
 rng.shuffle(cards); // [3, 1, 5, 2, 4] (example)
 ```
 
-### gaussian()
+### [`gaussian()`](###gaussian())
 
 Generate a random number with Gaussian (normal) distribution using Box-Muller transform
 
-| Return | |
-| --- | --- |
-| number | A random number from the normal distribution |
+**Return**
 
 | Name | Type | Description |
-| --- | --- | --- |
-| mean | number | The mean of the distribution (default: 0) |
-| stdDev | number | The standard deviation (default: 1) |
+|------|------|-------------|
+| random | `number` | A random number from the normal distribution |
 
-```javascript
+**Parameters**
+
+| Name | Type | Description |
+|------|------|-------------|
+| mean | `number` | The mean of the distribution (default: 0) |
+| stdDev | `number` | The standard deviation (default: 1) |
+
+**Exemple**
+
+```js
 const iq = rng.gaussian(100, 15); // IQ distribution
 const height = rng.gaussian(170, 10); // Height in cm
 ```
 
-### reset()
+### [`reset()`](###reset())
 
 Reset the generator to its initial state
 
-| Return | |
-| --- | --- |
-| Random | The random instance for chaining |
+**Return**
 
-```javascript
+| Name | Type | Description |
+|------|------|-------------|
+| this | `Random` | The random instance for chaining |
+
+**Exemple**
+
+```js
 rng.reset(); // Restart the sequence from the beginning
 ```
 
-### noise()
+### [`noise()`](###noise())
 
 Generate 1D/2D/3D Perlin noise
 
-| Return | |
-| --- | --- |
-| number | Noise value between -1 and 1 |
+**Return**
 
 | Name | Type | Description |
-| --- | --- | --- |
-| x | number | X coordinate |
-| y | number | Y coordinate (default: 0) |
-| z | number | Z coordinate (default: 0) |
+|------|------|-------------|
+| noise | `number` | Noise value between -1 and 1 |
 
-```javascript
+**Parameters**
+
+| Name | Type | Description |
+|------|------|-------------|
+| x | `number` | X coordinate |
+| y | `number` | Y coordinate (default: 0) |
+| z | `number` | Z coordinate (default: 0) |
+
+**Exemple**
+
+```js
 // 1D noise
 const value1D = rng.noise(x * 0.1);
 
@@ -209,83 +275,33 @@ const value2D = rng.noise(x * 0.05, y * 0.05);
 const value3D = rng.noise(x * 0.1, y * 0.1, time * 0.5);
 ```
 
-### fbm()
+### [`fbm()`](###fbm())
 
-Generate fractal Brownian motion (fBm) noise with multiple octaves for more natural-looking results
+Generate fractal Brownian motion (fBm) noise with multiple octaves
 
-| Return | |
-| --- | --- |
-| number | Noise value approximately between -1 and 1 |
+**Return**
 
 | Name | Type | Description |
-| --- | --- | --- |
-| x | number | X coordinate |
-| y | number | Y coordinate (default: 0) |
-| z | number | Z coordinate (default: 0) |
-| octaves | number | Number of octaves (default: 4) |
-| lacunarity | number | Frequency multiplier per octave (default: 2) |
-| persistence | number | Amplitude multiplier per octave (default: 0.5) |
+|------|------|-------------|
+| noise | `number` | Noise value approximately between -1 and 1 |
 
-```javascript
+**Parameters**
+
+| Name | Type | Description |
+|------|------|-------------|
+| x | `number` | X coordinate |
+| y | `number` | Y coordinate (default: 0) |
+| z | `number` | Z coordinate (default: 0) |
+| octaves | `number` | Number of octaves (default: 4) |
+| lacunarity | `number` | Frequency multiplier per octave (default: 2) |
+| persistence | `number` | Amplitude multiplier per octave (default: 0.5) |
+
+**Exemple**
+
+```js
 // Terrain generation
 const elevation = rng.fbm(x * 0.02, y * 0.02, 0, 6, 2, 0.5);
 
 // Cloud texture
 const cloud = rng.fbm(x * 0.01, y * 0.01, time, 4, 2.5, 0.4);
-```
-
-## Examples
-
-### Terrain Generation
-
-```javascript
-const rng = new Random('world-seed');
-const width = 256;
-const height = 256;
-
-for (let y = 0; y < height; y++) {
-    for (let x = 0; x < width; x++) {
-        const elevation = rng.fbm(x * 0.02, y * 0.02, 0, 6);
-        const normalized = (elevation + 1) / 2; // 0 to 1
-        
-        if (normalized < 0.4) {
-            // Water
-        } else if (normalized < 0.6) {
-            // Sand/Beach
-        } else if (normalized < 0.8) {
-            // Grass
-        } else {
-            // Mountain
-        }
-    }
-}
-```
-
-### Reproducible Random Events
-
-```javascript
-const rng = new Random('player-123');
-
-// Same seed = same sequence every time
-const loot = rng.pick(['sword', 'shield', 'potion']);
-const damage = rng.int(10, 20);
-const criticalHit = rng.chance(0.15);
-
-// Reset to replay the same sequence
-rng.reset();
-```
-
-### Procedural Animation
-
-```javascript
-function animate(time) {
-    const rng = new Random('anim');
-    
-    for (let i = 0; i < particles.length; i++) {
-        const offset = rng.noise(i * 0.5, time * 0.001);
-        particles[i].y += offset * 2;
-    }
-    
-    requestAnimationFrame(animate);
-}
 ```
