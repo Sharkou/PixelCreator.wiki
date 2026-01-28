@@ -8,6 +8,13 @@
 
 ##
 
+### Math
+- #### [Math](Math)
+- #### [Random](Random)
+- #### [Vector](Vector)
+
+##
+
 ### Graphics
 - #### [Shapes](Shapes)
 - #### [Color](Color)
