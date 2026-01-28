@@ -1,6 +1,5 @@
 ## Core
 - [Object](Object)
-- [Components](Components)
 - [Renderer](Renderer)
 - [Scene](Scene)
 - [Camera](Camera)
