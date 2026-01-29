@@ -1,9 +1,5 @@
 Dynamic light component for creating illumination effects.
 
----
-
-## Import
-
 ```javascript
 import { Light } from '/src/core/mod.js';
 ```
