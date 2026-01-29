@@ -1,5 +1,3 @@
-# Environment
-
 The **Environment** class provides runtime detection, platform identification, and capability checking for cross-platform compatibility.
 
 ---
