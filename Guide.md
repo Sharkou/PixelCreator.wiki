@@ -1,10 +1,10 @@
 # Getting Started with Pixel Creator
-
+<br>
 Welcome! This guide will help you understand Pixel Creator and start contributing to the project.
 
 ---
 
-## What is Pixel Creator?
+### What is Pixel Creator?
 
 Pixel Creator is a **web-based, beginner-oriented, no-code/low-code 2D multiplayer game engine**. It allows anyone to create online games (MMO, MOBA, .io-style) without programming knowledge.
 
