@@ -128,3 +128,11 @@ const platform = new Object('Platform', 300, 500, 200, 20);
 platform.addComponent(new RectangleRenderer('#8e44ad'));
 platform.addComponent(new RectCollider(0, 0, true, '#ff0000', 200, 20));
 ```
+
+---
+
+## See Also
+
+- [Circle](https://github.com/Sharkou/PixelCreator/wiki/Circle) – Circle renderer component
+- [Graphics](https://github.com/Sharkou/PixelCreator/wiki/Graphics) – Static drawing methods
+- [Color](https://github.com/Sharkou/PixelCreator/wiki/Color) – Color utilities

@@ -245,3 +245,11 @@ attack() {
     animator.play('attack', false, false);
 }
 ```
+
+---
+
+## See Also
+
+- [Animation](https://github.com/Sharkou/PixelCreator/wiki/Animation) – Animation clips
+- [Sprite](https://github.com/Sharkou/PixelCreator/wiki/Sprite) – Animated sprite component
+- [Time](https://github.com/Sharkou/PixelCreator/wiki/Time) – Time utilities

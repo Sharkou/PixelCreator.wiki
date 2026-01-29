@@ -134,3 +134,11 @@ The CircleRenderer draws an ellipse when width and height are different:
 const obj = new Object('Oval', 100, 100, 80, 40);
 obj.addComponent(new CircleRenderer('#f1c40f'));
 ```
+
+---
+
+## See Also
+
+- [Rectangle](https://github.com/Sharkou/PixelCreator/wiki/Rectangle) – Rectangle renderer component
+- [Graphics](https://github.com/Sharkou/PixelCreator/wiki/Graphics) – Static drawing methods
+- [Color](https://github.com/Sharkou/PixelCreator/wiki/Color) – Color utilities

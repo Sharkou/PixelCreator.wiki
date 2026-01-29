@@ -147,3 +147,11 @@ update(self) {
     }
 }
 ```
+
+---
+
+## See Also
+
+- [Animator](https://github.com/Sharkou/PixelCreator/wiki/Animator) – Animation controller
+- [Sprite](https://github.com/Sharkou/PixelCreator/wiki/Sprite) – Animated sprite component
+- [Time](https://github.com/Sharkou/PixelCreator/wiki/Time) – Time utilities

@@ -184,3 +184,11 @@ update(self) {
 ## Note
 
 The Controller requires the player object to have a `uid` property set for multiplayer support. The controller checks keyboard input for the specific user identified by `self.uid`.
+
+---
+
+## See Also
+
+- [Collider](https://github.com/Sharkou/PixelCreator/wiki/Collider) – Collision detection
+- [Keyboard](https://github.com/Sharkou/PixelCreator/wiki/Keyboard) – Keyboard input
+- [Gamepad](https://github.com/Sharkou/PixelCreator/wiki/Gamepad) – Gamepad input

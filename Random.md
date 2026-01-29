@@ -305,3 +305,10 @@ const elevation = rng.fbm(x * 0.02, y * 0.02, 0, 6, 2, 0.5);
 // Cloud texture
 const cloud = rng.fbm(x * 0.01, y * 0.01, time, 4, 2.5, 0.4);
 ```
+
+---
+
+## See Also
+
+- [Math](https://github.com/Sharkou/PixelCreator/wiki/Math) – Math utilities
+- [System](https://github.com/Sharkou/PixelCreator/wiki/System) – System utilities (includes random)

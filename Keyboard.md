@@ -140,3 +140,11 @@ Common key names used:
 | Numbers | `'0'`, `'1'`, `'2'`, ... |
 | Modifiers | `'Shift'`, `'Control'`, `'Alt'` |
 | Special | `'Enter'`, `'Escape'`, `'Tab'` |
+
+---
+
+## See Also
+
+- [Mouse](https://github.com/Sharkou/PixelCreator/wiki/Mouse) – Mouse input
+- [Gamepad](https://github.com/Sharkou/PixelCreator/wiki/Gamepad) – Gamepad input
+- [Controller](https://github.com/Sharkou/PixelCreator/wiki/Controller) – Player movement component

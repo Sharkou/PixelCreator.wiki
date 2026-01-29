@@ -760,3 +760,10 @@ Get the right direction vector
 ---
 
 © 2026 Pixel Creator 🚀 – [Website](https://pixelcreator.io/) | [GitHub](https://github.com/Sharkou/PixelCreator) | [Wiki](https://github.com/Sharkou/PixelCreator/wiki) | [Contributing](https://github.com/Sharkou/PixelCreator/blob/master/CONTRIBUTING.md) | [Guide](https://github.com/Sharkou/PixelCreator/wiki/Guide) | [Discord](https://discord.gg/X8scDNX) | [License](https://github.com/Sharkou/PixelCreator/blob/master/LICENSE.md)
+
+---
+
+## See Also
+
+- [Math](https://github.com/Sharkou/PixelCreator/wiki/Math) – Math utilities
+- [Object](https://github.com/Sharkou/PixelCreator/wiki/Object) – Game object (uses vectors for position)

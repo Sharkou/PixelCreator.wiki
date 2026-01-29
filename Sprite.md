@@ -118,3 +118,11 @@ enemy.addComponent(new CircleCollider(0, 0, true, '#ff0000', 24));
 
 scene.add(enemy);
 ```
+
+---
+
+## See Also
+
+- [Texture](https://github.com/Sharkou/PixelCreator/wiki/Texture) – Simple image component
+- [Graphics](https://github.com/Sharkou/PixelCreator/wiki/Graphics) – Static drawing methods
+- [Animation](https://github.com/Sharkou/PixelCreator/wiki/Animation) – Animation clips

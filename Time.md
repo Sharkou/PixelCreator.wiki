@@ -129,3 +129,10 @@ class Animation {
     }
 }
 ```
+
+---
+
+## See Also
+
+- [Performance](https://github.com/Sharkou/PixelCreator/wiki/Performance) – Performance monitoring
+- [Animator](https://github.com/Sharkou/PixelCreator/wiki/Animator) – Animation controller

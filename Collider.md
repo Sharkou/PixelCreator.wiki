@@ -336,3 +336,10 @@ class Enemy {
     }
 }
 ```
+
+---
+
+## See Also
+
+- [Controller](https://github.com/Sharkou/PixelCreator/wiki/Controller) – Player movement component
+- [Object](https://github.com/Sharkou/PixelCreator/wiki/Object) – Game object

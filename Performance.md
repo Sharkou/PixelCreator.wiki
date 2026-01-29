@@ -147,3 +147,10 @@ function update() {
     player.x += velocity * Performance.delta;
 }
 ```
+
+---
+
+## See Also
+
+- [Time](https://github.com/Sharkou/PixelCreator/wiki/Time) – Time utilities
+- [Renderer](https://github.com/Sharkou/PixelCreator/wiki/Renderer) – Rendering system

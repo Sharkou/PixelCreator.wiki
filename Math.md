@@ -95,3 +95,10 @@ Math.lerp(0, 100, -0.5); // Returns 0 (clamped)
 Math.lerp(0, 100, 1.5);  // Returns 100 (clamped)
 Math.lerp(0, 100, 0.5);  // Returns 50
 ```
+
+---
+
+## See Also
+
+- [Vector](https://github.com/Sharkou/PixelCreator/wiki/Vector) – Vector mathematics
+- [Random](https://github.com/Sharkou/PixelCreator/wiki/Random) – Random number generation

@@ -166,3 +166,10 @@ class Movement {
     }
 }
 ```
+
+---
+
+## See Also
+
+- [Sprite](https://github.com/Sharkou/PixelCreator/wiki/Sprite) – Animated sprite component
+- [Graphics](https://github.com/Sharkou/PixelCreator/wiki/Graphics) – Static drawing methods

@@ -348,3 +348,10 @@ System.addEventListener('mousemove', () => {
     updateHoverState();
 });
 ```
+
+---
+
+## See Also
+
+- [Keyboard](https://github.com/Sharkou/PixelCreator/wiki/Keyboard) – Keyboard input
+- [Gamepad](https://github.com/Sharkou/PixelCreator/wiki/Gamepad) – Gamepad input
