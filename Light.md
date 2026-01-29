@@ -2,17 +2,15 @@ Dynamic light component for creating illumination effects.
 
 ```javascript
 import { Light } from '/src/core/mod.js';
+
+new Light(color, opacity, radius)
 ```
 
 ---
 
-## Constructor
+## Parameters
 
-```javascript
-new Light(color, opacity, radius)
-```
-
-| Parameter | Type | Default | Description |
+| Name | Type | Default | Description |
 |-----------|------|---------|-------------|
 | `color` | string | `'#FFFFFF'` | The light color |
 | `opacity` | number | `1` | The light opacity (0-1) |
