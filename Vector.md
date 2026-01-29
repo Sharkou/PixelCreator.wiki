@@ -15,7 +15,7 @@ const position = new Vector(100, 200);
 | y | number | The y component (default: 0) |
 | z | number | The z-index for depth sorting (default: 0) |
 
-> ℹ️ The `z` component is used only for **z-index ordering** (depth sorting). The engine is strictly 2D.
+> The `z` component is used only for **z-index ordering** (depth sorting).
 
 ---
 
