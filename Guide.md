@@ -311,4 +311,4 @@ Key principles:
 
 ---
 
-*Made with ❤️ by [Sharkou](https://github.com/Sharkou)
+Made with ❤️ by [Sharkou](https://github.com/Sharkou)
