@@ -69,7 +69,3 @@ scene.add(fire);
 - [Light](https://github.com/Sharkou/PixelCreator/wiki/Light) – Dynamic lighting effects
 - [Graphics](https://github.com/Sharkou/PixelCreator/wiki/Graphics) – Static drawing methods
 - [Color](https://github.com/Sharkou/PixelCreator/wiki/Color) – Color utilities
-
----
-
-© 2026 Pixel Creator 🚀 – [Website](https://pixelcreator.io/) | [GitHub](https://github.com/Sharkou/PixelCreator) | [Wiki](https://github.com/Sharkou/PixelCreator/wiki) | [Discord](https://discord.gg/X8scDNX)
