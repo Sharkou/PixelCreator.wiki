@@ -6,9 +6,9 @@ API Reference for Pixel Creator Engine
 
 ### Core
 
-• [Object](https://github.com/Sharkou/PixelCreator/wiki/Object)
+[Object](https://github.com/Sharkou/PixelCreator/wiki/Object)
 
-• [Renderer](https://github.com/Sharkou/PixelCreator/wiki/Renderer)
+[Renderer](https://github.com/Sharkou/PixelCreator/wiki/Renderer)
 
 • [Scene](https://github.com/Sharkou/PixelCreator/wiki/Scene)
 
