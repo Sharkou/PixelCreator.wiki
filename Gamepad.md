@@ -1,5 +1,3 @@
-# Gamepad
-
 The **Gamepad** class provides complete controller support with button detection, analog sticks, triggers, and vibration feedback.
 
 ---
