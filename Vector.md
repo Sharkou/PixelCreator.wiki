@@ -1,5 +1,3 @@
-# Vector
-
 Create a new vector for physics, movement, and transformations
 
 ```javascript
