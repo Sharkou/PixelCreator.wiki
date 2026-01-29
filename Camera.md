@@ -1,5 +1,3 @@
-# Camera
-
 Initialize a new `Camera` component
 
 ```javascript
