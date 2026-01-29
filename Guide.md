@@ -311,4 +311,4 @@ Key principles:
 
 ---
 
-*Made with ❤️ by Dylan "Sharkou" Audic*
+*Made with ❤️ by [Sharkou](https://github.com/Sharkou)
