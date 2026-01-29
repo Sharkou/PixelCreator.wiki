@@ -1,5 +1,3 @@
-# Light
-
 Dynamic light component for creating illumination effects.
 
 ---
