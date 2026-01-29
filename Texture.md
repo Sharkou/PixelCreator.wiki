@@ -110,7 +110,7 @@ Load a texture asynchronously
 
 | Name | Type | Description |
 |------|------|-------------|
-| promise | `Promise<HTMLImageElement>` | Promise resolving to the loaded image |
+| image | `Promise<HTMLImageElement>` | Promise resolving to the loaded image |
 
 **Parameters**
 
