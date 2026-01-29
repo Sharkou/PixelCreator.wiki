@@ -28,7 +28,7 @@ The initial seed value (converted to uint32)
 |------|------|
 | seed | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 const seed = rng.seed;
@@ -44,7 +44,7 @@ The current state of the generator
 |------|------|
 | state | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 const state = rng.state;
@@ -60,7 +60,7 @@ The permutation table used for Perlin noise (512 values)
 |------|------|
 | permutation | `Uint8Array` |
 
-**Exemple**
+**Example**
 
 ```js
 const perm = rng.permutation;
@@ -80,7 +80,7 @@ Generate the next pseudo-random number using Mulberry32 algorithm
 |------|------|-------------|
 | random | `number` | A random float between 0 (inclusive) and 1 (exclusive) |
 
-**Exemple**
+**Example**
 
 ```js
 const value = rng.next(); // 0.0 to 0.999...
@@ -103,7 +103,7 @@ Get a random integer between min and max (inclusive)
 | min | `number` | The minimum value (default: 0) |
 | max | `number` | The maximum value (default: 100) |
 
-**Exemple**
+**Example**
 
 ```js
 const dice = rng.int(1, 6); // 1 to 6
@@ -127,7 +127,7 @@ Get a random float between min and max
 | min | `number` | The minimum value (default: 0) |
 | max | `number` | The maximum value (default: 1) |
 
-**Exemple**
+**Example**
 
 ```js
 const value = rng.float(0, 10); // 0.0 to 10.0
@@ -150,7 +150,7 @@ Determine if an event occurs based on probability
 |------|------|-------------|
 | probability | `number` | The probability from 0 to 1 (default: 0.5) |
 
-**Exemple**
+**Example**
 
 ```js
 if (rng.chance(0.25)) {
@@ -174,7 +174,7 @@ Pick a random element from an array
 |------|------|-------------|
 | array | `Array` | The array to pick from |
 
-**Exemple**
+**Example**
 
 ```js
 const colors = ['red', 'green', 'blue'];
@@ -197,7 +197,7 @@ Shuffle an array in place using Fisher-Yates algorithm
 |------|------|-------------|
 | array | `Array` | The array to shuffle |
 
-**Exemple**
+**Example**
 
 ```js
 const cards = [1, 2, 3, 4, 5];
@@ -221,7 +221,7 @@ Generate a random number with Gaussian (normal) distribution using Box-Muller tr
 | mean | `number` | The mean of the distribution (default: 0) |
 | stdDev | `number` | The standard deviation (default: 1) |
 
-**Exemple**
+**Example**
 
 ```js
 const iq = rng.gaussian(100, 15); // IQ distribution
@@ -238,7 +238,7 @@ Reset the generator to its initial state
 |------|------|-------------|
 | this | `Random` | The random instance for chaining |
 
-**Exemple**
+**Example**
 
 ```js
 rng.reset(); // Restart the sequence from the beginning
@@ -262,7 +262,7 @@ Generate 1D/2D/3D Perlin noise
 | y | `number` | Y coordinate (default: 0) |
 | z | `number` | Z coordinate (default: 0) |
 
-**Exemple**
+**Example**
 
 ```js
 // 1D noise
@@ -296,7 +296,7 @@ Generate fractal Brownian motion (fBm) noise with multiple octaves
 | lacunarity | `number` | Frequency multiplier per octave (default: 2) |
 | persistence | `number` | Amplitude multiplier per octave (default: 0.5) |
 
-**Exemple**
+**Example**
 
 ```js
 // Terrain generation

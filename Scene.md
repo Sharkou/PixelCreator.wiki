@@ -28,7 +28,7 @@ Get the `Scene` name
 |------|------|
 | name | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 const scene = new Scene('Main Scene');
@@ -45,7 +45,7 @@ Contains all `Scene` objects
 |------|------|
 | objects | `Array` |
 
-**Exemple**
+**Example**
 
 ```js
 for (let id in scene.objects) {
@@ -75,7 +75,7 @@ Get current object
 |------|------|
 | currentObject | `Object` |
 
-**Exemple**
+**Example**
 
 ```js
 let current_object = scene.current;
@@ -91,7 +91,7 @@ Get active `Scene` camera
 |------|------|
 | camera | `Camera` |
 
-**Exemple**
+**Example**
 
 ```js
 let camera = scene.camera;
@@ -107,7 +107,7 @@ Get current `Scene`
 |------|------|
 | main | `Scene` |
 
-**Exemple**
+**Example**
 
 ```js
 const scene = Scene.main;
@@ -123,7 +123,7 @@ The `CanvasRenderingContext2D` of the `Renderer`
 |------|------|
 | ctx | `HTMLCanvasElement` |
 
-**Exemple**
+**Example**
 
 ```js
 const ctx = renderer.ctx;
@@ -139,7 +139,7 @@ Get current `Renderer`
 |------|------|
 | main | `Renderer` |
 
-**Exemple**
+**Example**
 
 ```js
 const currentRenderer = renderer.main;
@@ -164,7 +164,7 @@ Add a new `Object` to `Scene`
 | obj | `Object` | The object to add |
 | dispatch | `boolean` | Dispatch the evenement |
 
-**Exemple**
+**Example**
 
 ```js
 let obj = new Object();
@@ -186,7 +186,7 @@ Remove an `Object` from `Scene`
 | obj | `Object` | The object to remove |
 | dispatch | `boolean` | Dispatch the evenement |
 
-**Exemple**
+**Example**
 
 ```js
 let obj = new Object();
@@ -209,7 +209,7 @@ Instanciate an `Object` to `Scene`
 | obj| `Object` | The object to instantiate |
 | dispatch | `boolean` | Dispatch the evenement |
 
-**Exemple**
+**Example**
 
 ```js
 let obj = new Object();
@@ -230,7 +230,7 @@ Clear the `canvas`
 |------|------|--------|
 | color | `string` | The clear color |
 
-**Exemple**
+**Example**
 
 ```js
 renderer.clear('#000000');
@@ -251,7 +251,7 @@ Resize the `canvas`
 | width | `number` | The resize width |
 | height | `number` | The resize height |
 
-**Exemple**
+**Example**
 
 ```js
 window.onresize = function() {

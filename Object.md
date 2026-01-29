@@ -32,7 +32,7 @@ Get `Object` identifier
 |------|------|
 | id | `string` |
 
-**Exemple**
+**Example**
 
 ```js
 const playerId = player.id;
@@ -48,7 +48,7 @@ Get `Object` name
 |------|------|
 | name | `string` |
 
-**Exemple**
+**Example**
 
 ```js
 particleSystem.name = 'Particle System';
@@ -64,7 +64,7 @@ Get `Object` tag
 |------|------|
 | tag | `string` |
 
-**Exemple**
+**Example**
 
 ```js
 zombie.tag = 'enemy';
@@ -80,7 +80,7 @@ Get `Object` x-coordinate position
 |------|------|
 | x | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 player.x += 1;
@@ -96,7 +96,7 @@ Get `Object` y-coordinate position
 |------|------|
 | y | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 player.y += 1;
@@ -112,7 +112,7 @@ Get `Object` width
 |------|------|
 | width | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 player.width = 200;
@@ -128,7 +128,7 @@ Get `Object` height
 |------|------|
 | height | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 player.height = 150;
@@ -144,7 +144,7 @@ Get `Object` layer (z-index)
 |------|------|
 | layer | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 player.height = 150;
@@ -160,7 +160,7 @@ Get `Object` active status
 |------|------|
 | active | `boolean` |
 
-**Exemple**
+**Example**
 
 ```js
 hud.active;
@@ -176,7 +176,7 @@ Get `Object` visible status
 |------|------|
 | visible | `boolean` |
 
-**Exemple**
+**Example**
 
 ```js
 player.visible;
@@ -192,7 +192,7 @@ Get `Object` locking status
 |------|------|
 | lock | `boolean` |
 
-**Exemple**
+**Example**
 
 ```js
 door.lock;
@@ -208,7 +208,7 @@ Get `Object` static status
 |------|------|
 | static | `boolean` |
 
-**Exemple**
+**Example**
 
 ```js
 if (light.static) {
@@ -226,7 +226,7 @@ Get `Object` rotation degree
 |------|------|
 | rotation | `Vector` |
 
-**Exemple**
+**Example**
 
 ```js
 player.target(enemy.rotation);
@@ -242,7 +242,7 @@ Get `Object` scaling percentage
 |------|------|
 | scaling | `Vector` |
 
-**Exemple**
+**Example**
 
 ```js
 if (boss.scaling > 2) {
@@ -260,7 +260,7 @@ Get the array `Object` childs
 |------|------|
 | childs | `Array` |
 
-**Exemple**
+**Example**
 
 ```js
 player.childs.push(new Weapon());
@@ -276,7 +276,7 @@ Get the array `Object` components
 |------|------|
 | components | `Array` |
 
-**Exemple**
+**Example**
 
 ```js
 const playerName = player.components.name; // || player.components['name'];
@@ -291,7 +291,7 @@ const playerName = player.components.name; // || player.components['name'];
 `update` is called every frame while `Object` is `active`
 > *Do not modify this method.*
 
-**Exemple**
+**Example**
 
 ```js
 import { Time } from '/src/time/time.js';
@@ -323,7 +323,7 @@ export class Accelerator {
 `draw` is called every frame while `Object` is `visible`
 > *Do not modify this method.*
 
-**Exemple**
+**Example**
 
 ```js
 export class Aura {
@@ -364,7 +364,7 @@ Add the `Object` component
 |------|------|--------|
 | component | `Component` | `void` |
 
-**Exemple**
+**Example**
 
 ```js
 let circle = new Object();
@@ -386,7 +386,7 @@ Remove the `Object` component
 |------|------|--------|
 | component | `Component` | The component to remove |
 
-**Exemple**
+**Example**
 
 ```js
 let creeper = new Object();
@@ -407,7 +407,7 @@ Add child to `Object`
 |------|------|--------|
 | child | `Object` | The child to add |
 
-**Exemple**
+**Example**
 
 ```js
 let parent = new Object('Parent');
@@ -429,7 +429,7 @@ Remove child from `Object`
 |------|------|--------|
 | child | `Object` | The child to remove |
 
-**Exemple**
+**Example**
 
 ```js
 let parent = new Object('Parent');
@@ -454,7 +454,7 @@ Contains the `Object` component
 |------|------|--------|
 | component | `Component` | The content component |
 
-**Exemple**
+**Example**
 
 ```js
 let circle = new Object();
@@ -480,7 +480,7 @@ Translate an `Object` using coordinates (x, y)
 | x | `number` | The x-coordinate translation of the entity |
 | y | `number` | The y-coordinate translation of the entity |
 
-**Exemple**
+**Example**
 
 ```js
 let player = new Object();
@@ -501,7 +501,7 @@ Rotate the `Object` by angle (in degrees)
 |------|------|--------|
 | angle | `number` | The angle in degrees |
 
-**Exemple**
+**Example**
 
 ```js
 let player = new Object();
@@ -522,7 +522,7 @@ Copy the `Object` properties
 |------|------|--------|
 | object | `Object` | The object to copy |
 
-**Exemple**
+**Example**
 
 ```js
 for (let id in scene.objects) {
@@ -547,7 +547,7 @@ Detect `Mouse` hover
 | x | `number` | The x mouse value |
 | y | `number` | The y mouse value |
 
-**Exemple**
+**Example**
 
 ```js
 if (obj.detectMouse(Mouse.x, Mouse.y)) {
@@ -572,7 +572,7 @@ Detect the sides for resizing the editor
 | x | `number` | The x mouse value |
 | y | `number` | The y mouse value |
 
-**Exemple**
+**Example**
 
 ```js
 if (obj.detectMouse(Mouse.x, Mouse.y)) {
@@ -594,7 +594,7 @@ Select `Object` in editor with `Mouse`
 |------|------|--------|
 | context | `CanvasRenderingContext2D` | The current rendering context |
 
-**Exemple**
+**Example**
 
 ```js
 if (obj === scene.current && !obj.lock) {
@@ -618,7 +618,7 @@ Create image of the `Object`
 |------|------|--------|
 | context | `CanvasRenderingContext2D` | `The current rendering context` |
 
-**Exemple**
+**Example**
 
 ```js
 let obj = new Object();

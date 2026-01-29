@@ -28,7 +28,7 @@ The current frames per second
 |------|------|
 | fps | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 console.log('Current FPS:', Performance.fps);
@@ -54,7 +54,7 @@ The time delta since the last frame in seconds
 |------|------|
 | delta | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 const frameDelta = Performance.delta;
@@ -72,7 +72,7 @@ Update the performance metrics (call once per frame)
 |--------|
 | `void` |
 
-**Exemple**
+**Example**
 
 ```js
 function gameLoop() {
@@ -106,7 +106,7 @@ Display the FPS counter on a canvas
 |------|------|-------------|
 | ctx | `CanvasRenderingContext2D` | The canvas context |
 
-**Exemple**
+**Example**
 
 ```js
 function render() {

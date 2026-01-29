@@ -26,7 +26,7 @@ Linear interpolation between two values
 | value2 | `number` | End value |
 | amount | `number` | Interpolation factor (0-1) |
 
-**Exemple**
+**Example**
 
 ```js
 // Smoothly move from 0 to 100

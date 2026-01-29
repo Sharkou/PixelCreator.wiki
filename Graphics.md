@@ -36,7 +36,7 @@ Initialize or update the canvas context
 |------|------|-------------|
 | ctx | `CanvasRenderingContext2D` | The canvas context |
 
-**Exemple**
+**Example**
 
 ```js
 const canvas = document.getElementById('canvas');
@@ -58,7 +58,7 @@ Fill the current path with a color
 | color | `string` | The fill color |
 | opacity | `number` | The opacity (0-1, default: 1) |
 
-**Exemple**
+**Example**
 
 ```js
 Graphics.rect(100, 100, 50, 50);
@@ -81,7 +81,7 @@ Stroke the current path with a color
 | opacity | `number` | The opacity (0-1, default: 1) |
 | width | `number` | The line width (default: 1) |
 
-**Exemple**
+**Example**
 
 ```js
 Graphics.circle(100, 100, 25);
@@ -120,7 +120,7 @@ Draw a line between two points
 | x2 | `number` | End x-coordinate |
 | y2 | `number` | End y-coordinate |
 
-**Exemple**
+**Example**
 
 ```js
 Graphics.line(0, 0, 100, 100);
@@ -143,7 +143,7 @@ Draw a circle
 | y | `number` | Center y-coordinate |
 | r | `number` | Radius |
 
-**Exemple**
+**Example**
 
 ```js
 Graphics.circle(100, 100, 50);
@@ -167,7 +167,7 @@ Draw an ellipse
 | rx | `number` | Horizontal radius |
 | ry | `number` | Vertical radius |
 
-**Exemple**
+**Example**
 
 ```js
 Graphics.ellipse(100, 100, 60, 30);
@@ -191,7 +191,7 @@ Draw a rectangle (centered)
 | width | `number` | Width |
 | height | `number` | Height |
 
-**Exemple**
+**Example**
 
 ```js
 Graphics.rect(100, 100, 80, 60);
@@ -216,7 +216,7 @@ Draw an image (centered, natural size)
 | scaleX | `number` | Horizontal scale (default: 1) |
 | scaleY | `number` | Vertical scale (default: 1) |
 
-**Exemple**
+**Example**
 
 ```js
 Graphics.image(playerSprite, player.x, player.y);
@@ -243,7 +243,7 @@ Draw an image scaled to fit a box
 | boxX | `number` | Box width (default: 40) |
 | boxY | `number` | Box height (default: 40) |
 
-**Exemple**
+**Example**
 
 ```js
 // Draw image fitted to 64x64 box
@@ -266,7 +266,7 @@ Draw a dynamic light effect
 | y | `number` | Center y-coordinate |
 | radius | `number` | Light radius |
 
-**Exemple**
+**Example**
 
 ```js
 Graphics.light(torch.x, torch.y, 100);

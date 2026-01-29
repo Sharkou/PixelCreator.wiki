@@ -18,7 +18,7 @@ The current mouse x-coordinate on the canvas
 |------|------|
 | x | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 const mouseX = Mouse.x;
@@ -34,7 +34,7 @@ The current mouse y-coordinate on the canvas
 |------|------|
 | y | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 const mouseY = Mouse.y;
@@ -50,7 +50,7 @@ The current target element under the mouse
 |------|------|
 | target | `HTMLElement` |
 
-**Exemple**
+**Example**
 
 ```js
 if (Mouse.target === canvas) {
@@ -88,7 +88,7 @@ Indicates if the mouse is currently moving
 |------|------|
 | move | `boolean` |
 
-**Exemple**
+**Example**
 
 ```js
 if (Mouse.move) {
@@ -114,7 +114,7 @@ The last pressed mouse button name
 | `'middle'` | Middle mouse button (scroll wheel) |
 | `'right'` | Right mouse button |
 
-**Exemple**
+**Example**
 
 ```js
 if (Mouse.button === 'right') {
@@ -210,7 +210,7 @@ Get the mouse position relative to the canvas
 |------|------|-------------|
 | e | `MouseEvent` | The mouse event |
 
-**Exemple**
+**Example**
 
 ```js
 canvas.addEventListener('click', e => {
@@ -249,7 +249,7 @@ Check if any mouse button is pressed for a specific user
 |------|------|-------------|
 | uid | `string` | The user identifier |
 
-**Exemple**
+**Example**
 
 ```js
 if (Mouse.buttonPressed(player.uid)) {
@@ -335,7 +335,7 @@ Dispatched when a mouse button is released
 
 Dispatched when the mouse moves
 
-**Exemple**
+**Example**
 
 ```js
 System.addEventListener('mousedown', button => {

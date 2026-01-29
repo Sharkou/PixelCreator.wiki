@@ -24,7 +24,7 @@ Convert a single color component (0-255) to hexadecimal
 |------|------|-------------|
 | c | `number` | The color component (0-255) |
 
-**Exemple**
+**Example**
 
 ```js
 const hex = Color.componentToHex(255); // 'ff'
@@ -49,7 +49,7 @@ Convert RGB color values to hexadecimal format
 | g | `number` | The green component (0-255) |
 | b | `number` | The blue component (0-255) |
 
-**Exemple**
+**Example**
 
 ```js
 const hexColor = Color.RGBToHex(255, 128, 64); // '#ff8040'
@@ -72,7 +72,7 @@ Convert a hexadecimal number to RGB color string
 |------|------|-------------|
 | hex | `number` | The hexadecimal color number |
 
-**Exemple**
+**Example**
 
 ```js
 const rgbColor = Color.toColor(0xFF8040); // 'rgb(255,128,64)'
@@ -96,7 +96,7 @@ Create a transparent color by adding alpha to an RGB color
 | color | `string` | The RGB color string |
 | opacity | `number` | The opacity value (0-1) |
 
-**Exemple**
+**Example**
 
 ```js
 const transparent = Color.createAlphaColor('rgb(255,0,0)', 0.5);

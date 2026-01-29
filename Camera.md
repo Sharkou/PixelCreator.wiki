@@ -27,7 +27,7 @@ The background color of the camera
 | --- | --- |
 | string | The background color |
 
-**Exemple**
+**Example**
 
 ```javascript
 camera.getComponent('Camera').background = '#1a1a2e';
@@ -43,7 +43,7 @@ Fill the black stripes (letterboxing)
 | --- | --- |
 | boolean | Whether to fill the stripes (default: false) |
 
-**Exemple**
+**Example**
 
 ```javascript
 camera.getComponent('Camera').fill = true;
@@ -59,7 +59,7 @@ The x-limit for the camera's position
 | --- | --- |
 | number | The x boundary |
 
-**Exemple**
+**Example**
 
 ```javascript
 // Limit camera to map bounds
@@ -76,7 +76,7 @@ The y-limit for the camera's position
 | --- | --- |
 | number | The y boundary |
 
-**Exemple**
+**Example**
 
 ```javascript
 // Limit camera to map bounds
@@ -102,7 +102,7 @@ Camera offset for smooth following
 | speed | number | Follow speed (default: 0.1) |
 | friction | number | Friction coefficient (default: 0.95) |
 
-**Exemple**
+**Example**
 
 ```javascript
 const cam = camera.getComponent('Camera');
@@ -122,7 +122,7 @@ Get or set the main `Camera`
 | --- | --- |
 | Camera | The main camera |
 
-**Exemple**
+**Example**
 
 ```javascript
 // Get main camera
@@ -150,7 +150,7 @@ Preview the component in the editor
 | --- | --- | --- |
 | self | Object | The container object |
 
-**Exemple**
+**Example**
 
 ```javascript
 // Called automatically by the renderer in inspector mode

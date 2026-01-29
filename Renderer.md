@@ -32,7 +32,7 @@ Get `Renderer` width
 |------|------|
 | width | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 const width = renderer.width;
@@ -48,7 +48,7 @@ Get `Renderer` height
 |------|------|
 | height | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 const height = renderer.height;
@@ -64,7 +64,7 @@ The ratio of the `Renderer` relative to the `Camera`
 |------|------|
 | ratio | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 const ratio = renderer.ratio;
@@ -80,7 +80,7 @@ The `Renderer` DOM `Element` parent
 |------|------|
 | parent | `Element` |
 
-**Exemple**
+**Example**
 
 ```js
 const canvas = document.getElementById('canvas');
@@ -176,7 +176,7 @@ Initialize the `Renderer`
 | scene | `Scene` | The renderer scene |
 | camera | `Camera` | The renderer camera |
 
-**Exemple**
+**Example**
 
 ```js
 const renderer = new Renderer(canvas.clientWidth, canvas.clientHeight, canvas);
@@ -202,7 +202,7 @@ Render the `Scene`
 | scene | `Scene` | The renderer scene |
 | camera | `Camera` | The renderer camera |
 
-**Exemple**
+**Example**
 
 ```js
 function loop() {
@@ -225,7 +225,7 @@ Clear the `canvas`
 |------|------|--------|
 | color | `string` | The clear color |
 
-**Exemple**
+**Example**
 
 ```js
 renderer.clear('#000000');
@@ -246,7 +246,7 @@ Resize the `canvas`
 | width | `number` | The resize width |
 | height | `number` | The resize height |
 
-**Exemple**
+**Example**
 
 ```js
 window.onresize = function() {

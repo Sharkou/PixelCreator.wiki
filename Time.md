@@ -18,7 +18,7 @@ The time elapsed since the last frame in milliseconds
 |------|------|
 | deltaTime | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 // Move object at consistent speed regardless of frame rate
@@ -35,7 +35,7 @@ The current timestamp in milliseconds
 |------|------|
 | current | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 const currentTime = Time.current;
@@ -65,7 +65,7 @@ Get the current high-resolution timestamp
 |------|------|-------------|
 | current | `DOMHighResTimeStamp` | The current time in milliseconds |
 
-**Exemple**
+**Example**
 
 ```js
 const startTime = Time.now();

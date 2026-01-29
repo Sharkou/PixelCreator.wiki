@@ -33,7 +33,7 @@ The source path of the texture
 |------|------|
 | source | `string` |
 
-**Exemple**
+**Example**
 
 ```js
 texture.source = 'newSprite.png';
@@ -59,7 +59,7 @@ Whether to flip the texture horizontally
 |------|------|
 | flip | `boolean` |
 
-**Exemple**
+**Example**
 
 ```js
 // Flip when facing left
@@ -118,7 +118,7 @@ Load a texture asynchronously
 |------|------|-------------|
 | src | `string` | The image source URL |
 
-**Exemple**
+**Example**
 
 ```js
 const image = await Texture.load('/images/player.png');

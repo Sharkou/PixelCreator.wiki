@@ -16,7 +16,7 @@ Get events array
 
 > ⚠️ Do not use this static property directly.
 
-**Exemple**
+**Example**
 
 ```javascript
 System.events[e].push(fn); // add event listener function
@@ -36,7 +36,7 @@ Create unique ID
 | --- | --- |
 | string | The unique ID |
 
-**Exemple**
+**Example**
 
 ```javascript
 let obj = new Object();
@@ -62,7 +62,7 @@ Generate random number between a and b
 | a | number | The first number |
 | b | number | The second number |
 
-**Exemple**
+**Example**
 
 ```javascript
 const rng = System.random(0, 10);
@@ -85,7 +85,7 @@ Synchronize a component's properties for reactive updates
 | object | Object | The object to sync |
 | component | Object | The component to sync (optional) |
 
-**Exemple**
+**Example**
 
 ```javascript
 System.sync(obj);
@@ -113,7 +113,7 @@ Create a file
 | path | string | The path (default: '/') |
 | data | Blob | The data (default: null) |
 
-**Exemple**
+**Example**
 
 ```javascript
 const file = System.createFile('script.js', 'text/javascript', '/', 'console.log("Hello")');
@@ -136,7 +136,7 @@ Validate input text (blur on Enter key)
 | e | HTMLElement | The element to blur |
 | event | KeyboardEvent | The keyboard event |
 
-**Exemple**
+**Example**
 
 ```javascript
 input.addEventListener('keydown', (event) => System.validate(input, event));
@@ -159,7 +159,7 @@ Dispatch event to all listeners
 | e | string | The event name |
 | data | Object | The data to pass (default: null) |
 
-**Exemple**
+**Example**
 
 ```javascript
 System.dispatchEvent('add', obj);
@@ -183,7 +183,7 @@ Listen to an event
 | e | string | The event name |
 | fn | Function | The callback function |
 
-**Exemple**
+**Example**
 
 ```javascript
 System.addEventListener('add', (obj) => {
@@ -213,7 +213,7 @@ Set interval with number of repetitions
 | delay | number | The delay in milliseconds |
 | repetitions | number | The number of repetitions |
 
-**Exemple**
+**Example**
 
 ```javascript
 System.setIntervalX(() => {
@@ -237,7 +237,7 @@ Include a JavaScript module
 | --- | --- | --- |
 | url | string | The script URL |
 
-**Exemple**
+**Example**
 
 ```javascript
 System.include('/plugins/custom-plugin.js');
@@ -261,7 +261,7 @@ Stringify an object (including functions)
 | --- | --- | --- |
 | o | Object | The object to stringify |
 
-**Exemple**
+**Example**
 
 ```javascript
 const json = System.stringify(obj);
@@ -285,7 +285,7 @@ Parse a JSON string (including functions)
 | --- | --- | --- |
 | o | string | The JSON string |
 
-**Exemple**
+**Example**
 
 ```javascript
 const obj = System.parse(json);
@@ -303,7 +303,7 @@ Get current date formatted
 | --- | --- |
 | string | The formatted date [YYYY-MM-DD HH:MM:SS.mmm] |
 
-**Exemple**
+**Example**
 
 ```javascript
 console.log(System.getDate()); // [2026-01-29 14:30:45.123]
@@ -325,7 +325,7 @@ Log a message with blue color
 | --- | --- | --- |
 | string | string | The message to log |
 
-**Exemple**
+**Example**
 
 ```javascript
 System.log('Engine initialized');
@@ -347,7 +347,7 @@ Log a debug message with green color (server prefix)
 | --- | --- | --- |
 | string | string | The message to log |
 
-**Exemple**
+**Example**
 
 ```javascript
 System.debug('Connection established');
@@ -369,7 +369,7 @@ Log a warning message with yellow color
 | --- | --- | --- |
 | string | string | The warning message |
 
-**Exemple**
+**Example**
 
 ```javascript
 System.warn('Deprecated method used');

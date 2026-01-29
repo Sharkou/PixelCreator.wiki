@@ -37,7 +37,7 @@ Object containing all registered animations
 |------|------|
 | animations | `Object` |
 
-**Exemple**
+**Example**
 
 ```js
 animator.animations = {
@@ -57,7 +57,7 @@ The currently playing animation
 |------|------|
 | current | `Animation` |
 
-**Exemple**
+**Example**
 
 ```js
 if (animator.current === animator.animations.attack) {
@@ -75,7 +75,7 @@ Whether to flip the animation horizontally
 |------|------|
 | flip | `boolean` |
 
-**Exemple**
+**Example**
 
 ```js
 animator.flip = true; // Face left
@@ -111,7 +111,7 @@ Play a named animation
 | flip | `boolean` | Flip horizontally (default: false) |
 | stoppable | `boolean` | Can be interrupted (default: true) |
 
-**Exemple**
+**Example**
 
 ```js
 // Play walk animation facing right
@@ -132,7 +132,7 @@ Stop the current animation
 |--------|
 | `void` |
 
-**Exemple**
+**Example**
 
 ```js
 animator.stop();
@@ -166,7 +166,7 @@ Add an animation to the animator
 |------|------|-------------|
 | animation | `Object` | Object with animation name as key |
 
-**Exemple**
+**Example**
 
 ```js
 animator.add({ jump: new Animation(jumpFrames, 100) });
@@ -187,7 +187,7 @@ Remove an animation from the animator
 |------|------|-------------|
 | animation | `Object` | Object with animation name as key |
 
-**Exemple**
+**Example**
 
 ```js
 animator.remove({ jump: null });

@@ -32,7 +32,7 @@ The array of animation frames
 |------|------|
 | frames | `Array` |
 
-**Exemple**
+**Example**
 
 ```js
 animation.frames = [idle1, idle2, idle3];
@@ -48,7 +48,7 @@ The time per frame in milliseconds
 |------|------|
 | speed | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 animation.speed = 150; // Slower animation
@@ -64,7 +64,7 @@ Indicates if the animation has completed its cycle
 |------|------|
 | end | `boolean` |
 
-**Exemple**
+**Example**
 
 ```js
 if (animation.end) {
@@ -82,7 +82,7 @@ The current frame index
 |------|------|
 | i | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 console.log('Current frame:', animation.i);
@@ -107,7 +107,7 @@ Update the animation (advances frames based on time)
 | self | `Object` | The parent object |
 | flip | `boolean` | Flip the texture horizontally (default: false) |
 
-**Exemple**
+**Example**
 
 ```js
 // Called automatically by the engine

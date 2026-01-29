@@ -31,7 +31,7 @@ The color of the rectangle
 |------|------|
 | color | `string` |
 
-**Exemple**
+**Example**
 
 ```js
 rectRenderer.color = '#3498db';
@@ -47,7 +47,7 @@ The opacity of the rectangle
 |------|------|
 | opacity | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 rectRenderer.opacity = 0.7;
@@ -63,7 +63,7 @@ Whether to fill or stroke the rectangle
 |------|------|
 | fill | `boolean` |
 
-**Exemple**
+**Example**
 
 ```js
 rectRenderer.fill = false; // Draw outline only

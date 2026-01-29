@@ -63,7 +63,7 @@ Create a copy of this vector
 | --- | --- |
 | Vector | A new vector with the same components |
 
-**Exemple**
+**Example**
 
 ```javascript
 const copy = velocity.clone();
@@ -87,7 +87,7 @@ Copy values from another vector
 | --- | --- | --- |
 | v | Vector | The vector to copy from |
 
-**Exemple**
+**Example**
 
 ```javascript
 position.copy(targetPosition);
@@ -113,7 +113,7 @@ Set vector components
 | y | number | The y component |
 | z | number | The z component (optional, default: 0) |
 
-**Exemple**
+**Example**
 
 ```javascript
 velocity.set(5, 3);
@@ -137,7 +137,7 @@ Add another vector to this vector
 | --- | --- | --- |
 | v | Vector | The vector to add |
 
-**Exemple**
+**Example**
 
 ```javascript
 position.add(velocity);
@@ -161,7 +161,7 @@ Subtract another vector from this vector
 | --- | --- | --- |
 | v | Vector | The vector to subtract |
 
-**Exemple**
+**Example**
 
 ```javascript
 const direction = target.clone().sub(position);
@@ -185,7 +185,7 @@ Multiply this vector by a scalar
 | --- | --- | --- |
 | scalar | number | The scalar value |
 
-**Exemple**
+**Example**
 
 ```javascript
 velocity.mult(2); // Double speed
@@ -209,7 +209,7 @@ Divide this vector by a scalar
 | --- | --- | --- |
 | scalar | number | The scalar value |
 
-**Exemple**
+**Example**
 
 ```javascript
 velocity.div(2); // Half speed
@@ -227,7 +227,7 @@ Calculate the magnitude (length) of this vector
 | --- | --- |
 | number | The magnitude |
 
-**Exemple**
+**Example**
 
 ```javascript
 const speed = velocity.mag();
@@ -245,7 +245,7 @@ Calculate the squared magnitude (faster, no sqrt)
 | --- | --- |
 | number | The squared magnitude |
 
-**Exemple**
+**Example**
 
 ```javascript
 if (velocity.magSq() > maxSpeed * maxSpeed) {
@@ -265,7 +265,7 @@ Normalize this vector (make it unit length)
 | --- | --- |
 | Vector | This vector for chaining |
 
-**Exemple**
+**Example**
 
 ```javascript
 const direction = velocity.clone().normalize();
@@ -289,7 +289,7 @@ Set the magnitude of this vector
 | --- | --- | --- |
 | len | number | The new magnitude |
 
-**Exemple**
+**Example**
 
 ```javascript
 velocity.setMag(5); // Set speed to 5
@@ -313,7 +313,7 @@ Limit the magnitude of this vector
 | --- | --- | --- |
 | max | number | The maximum magnitude |
 
-**Exemple**
+**Example**
 
 ```javascript
 velocity.limit(10); // Cap speed at 10
@@ -337,7 +337,7 @@ Calculate the dot product with another vector
 | --- | --- | --- |
 | v | Vector | The other vector |
 
-**Exemple**
+**Example**
 
 ```javascript
 const alignment = velocity.dot(targetDirection);
@@ -379,7 +379,7 @@ Calculate the distance to another vector
 | --- | --- | --- |
 | v | Vector | The other vector |
 
-**Exemple**
+**Example**
 
 ```javascript
 const distance = player.position.dist(enemy.position);
@@ -403,7 +403,7 @@ Calculate the squared distance to another vector (faster)
 | --- | --- | --- |
 | v | Vector | The other vector |
 
-**Exemple**
+**Example**
 
 ```javascript
 if (position.distSq(target) < range * range) {
@@ -423,7 +423,7 @@ Calculate the angle of this vector (2D)
 | --- | --- |
 | number | The angle in radians |
 
-**Exemple**
+**Example**
 
 ```javascript
 const angle = velocity.heading();
@@ -447,7 +447,7 @@ Rotate this vector by an angle (2D)
 | --- | --- | --- |
 | angle | number | The angle in radians |
 
-**Exemple**
+**Example**
 
 ```javascript
 velocity.rotate(Math.PI / 4); // Rotate 45 degrees
@@ -490,7 +490,7 @@ Linear interpolation to another vector
 | v | Vector | The target vector |
 | t | number | The interpolation factor (0-1) |
 
-**Exemple**
+**Example**
 
 ```javascript
 position.lerp(target, 0.1); // Smooth movement
@@ -514,7 +514,7 @@ Reflect this vector off a surface with the given normal
 | --- | --- | --- |
 | normal | Vector | The surface normal |
 
-**Exemple**
+**Example**
 
 ```javascript
 velocity.reflect(wallNormal); // Bounce off wall
@@ -544,7 +544,7 @@ Convert to string
 | --- | --- |
 | string | String representation |
 
-**Exemple**
+**Example**
 
 ```javascript
 console.log(position.toString()); // "Vector(100, 200, 0)"
@@ -589,7 +589,7 @@ Create a vector from an angle (2D)
 | angle | number | The angle in radians |
 | length | number | The magnitude (default: 1) |
 
-**Exemple**
+**Example**
 
 ```javascript
 const direction = Vector.fromAngle(Math.PI / 2); // Pointing up

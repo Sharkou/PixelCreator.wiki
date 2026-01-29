@@ -24,7 +24,7 @@ Check if any key is currently pressed for a specific user
 |------|------|-------------|
 | uid | `string` | The user identifier |
 
-**Exemple**
+**Example**
 
 ```js
 if (Keyboard.keyPressed(player.uid)) {
@@ -48,7 +48,7 @@ Check if all keys are released for a specific user
 |------|------|-------------|
 | uid | `string` | The user identifier |
 
-**Exemple**
+**Example**
 
 ```js
 if (Keyboard.keyReleased(player.uid)) {
@@ -72,7 +72,7 @@ Get the keys object for a specific user
 |------|------|-------------|
 | uid | `string` | The user identifier |
 
-**Exemple**
+**Example**
 
 ```js
 const keys = Keyboard.keys(player.uid);
@@ -100,7 +100,7 @@ Dispatched when a key is pressed
 |------|------|-------------|
 | key | `string` | The key that was pressed |
 
-**Exemple**
+**Example**
 
 ```js
 System.addEventListener('keydown', key => {
@@ -118,7 +118,7 @@ Dispatched when a key is released
 |------|------|-------------|
 | key | `string` | The key that was released |
 
-**Exemple**
+**Example**
 
 ```js
 System.addEventListener('keyup', key => {

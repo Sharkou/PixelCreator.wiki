@@ -31,7 +31,7 @@ The color of the circle
 |------|------|
 | color | `string` |
 
-**Exemple**
+**Example**
 
 ```js
 circleRenderer.color = '#3498db';
@@ -47,7 +47,7 @@ The opacity of the circle
 |------|------|
 | opacity | `number` |
 
-**Exemple**
+**Example**
 
 ```js
 circleRenderer.opacity = 0.5;
@@ -63,7 +63,7 @@ Whether to fill or stroke the circle
 |------|------|
 | fill | `boolean` |
 
-**Exemple**
+**Example**
 
 ```js
 circleRenderer.fill = false; // Draw outline only
