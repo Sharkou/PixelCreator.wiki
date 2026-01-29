@@ -1,10 +1,4 @@
-# Particle
-
 Particle system component for creating visual effects like fire, smoke, sparks, and more.
-
----
-
-## Import
 
 ```javascript
 import { Particle } from '/src/core/mod.js';
