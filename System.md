@@ -1,5 +1,3 @@
-# System
-
 Core `System` static class synchronizing the engine
 
 ```javascript
