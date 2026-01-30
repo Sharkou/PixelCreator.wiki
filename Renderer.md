@@ -38,7 +38,7 @@ Get `Renderer` width
 const width = renderer.width;
 ```
 
-### [`height`](###width)
+### [`height`](###height)
 
 Get `Renderer` height
 
