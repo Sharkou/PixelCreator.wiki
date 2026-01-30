@@ -100,5 +100,4 @@ Create a transparent color by adding alpha to an RGB color
 
 ```js
 const transparent = Color.createAlphaColor('rgb(255,0,0)', 0.5);
-// 'rgb(255,0,0, 0.5)'
 ```
