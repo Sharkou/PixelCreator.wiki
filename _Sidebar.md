@@ -46,6 +46,10 @@
 
 ---
 
+### Editor
+
+---
+
 ### Resources
 > [📖 Guide](https://github.com/Sharkou/PixelCreator/wiki/Guide)
 > [📚 Reference](https://github.com/Sharkou/PixelCreator/wiki/Reference)
