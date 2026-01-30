@@ -1,15 +1,5 @@
 The **Environment** class provides runtime detection, platform identification, and capability checking for cross-platform compatibility.
 
----
-
-## Overview
-
-Environment helps detect where the code is running (browser, Deno, Node.js), what platform the user is on, and what features are available. This enables adaptive behavior across different devices and runtimes.
-
----
-
-## Import
-
 ```javascript
 import { Environment } from '/src/runtime/environment.js';
 ```
