@@ -21,39 +21,39 @@ const position = new Vector(100, 200);
 
 ## Properties
 
-### x
+### [`x`](###x)
 
 The x component of the vector
 
 | Type | Description |
 | --- | --- |
-| number | X value |
+| number | x value |
 
 ---
 
-### y
+### [`y`](###y)
 
 The y component of the vector
 
 | Type | Description |
 | --- | --- |
-| number | Y value |
+| number | y value |
 
 ---
 
-### z
+### [`z`](###z)
 
 The z component (depth sorting only)
 
 | Type | Description |
 | --- | --- |
-| number | Z-index value |
+| number | z-index value |
 
 ---
 
 ## Methods
 
-### clone()
+### [`clone()`](###clone())
 
 Create a copy of this vector
 
@@ -71,7 +71,7 @@ const copy = velocity.clone();
 
 ---
 
-### copy()
+### [`copy()`](###copy())
 
 Copy values from another vector
 
@@ -95,7 +95,7 @@ position.copy(targetPosition);
 
 ---
 
-### set()
+### [`set()`](###set())
 
 Set vector components
 
@@ -121,7 +121,7 @@ velocity.set(5, 3);
 
 ---
 
-### add()
+### [`add()`](###add())
 
 Add another vector to this vector
 
@@ -145,7 +145,7 @@ position.add(velocity);
 
 ---
 
-### sub()
+### [`sub()`](###sub())
 
 Subtract another vector from this vector
 
@@ -169,7 +169,7 @@ const direction = target.clone().sub(position);
 
 ---
 
-### mult()
+### [`mult()`](###mult())
 
 Multiply this vector by a scalar
 
@@ -193,7 +193,7 @@ velocity.mult(2); // Double speed
 
 ---
 
-### div()
+### [`div()`](###div())
 
 Divide this vector by a scalar
 
@@ -217,7 +217,7 @@ velocity.div(2); // Half speed
 
 ---
 
-### mag()
+### [`mag()`](###mag())
 
 Calculate the magnitude (length) of this vector
 
@@ -235,7 +235,7 @@ const speed = velocity.mag();
 
 ---
 
-### magSq()
+### [`magSq()`](###magSq())
 
 Calculate the squared magnitude (faster, no sqrt)
 
@@ -255,7 +255,7 @@ if (velocity.magSq() > maxSpeed * maxSpeed) {
 
 ---
 
-### normalize()
+### [`normalize()`](###normalize())
 
 Normalize this vector (make it unit length)
 
@@ -273,7 +273,7 @@ const direction = velocity.clone().normalize();
 
 ---
 
-### setMag()
+### [`setMag()`](###setMag())
 
 Set the magnitude of this vector
 
@@ -297,7 +297,7 @@ velocity.setMag(5); // Set speed to 5
 
 ---
 
-### limit()
+### [`limit()`](###limit())
 
 Limit the magnitude of this vector
 
@@ -321,7 +321,7 @@ velocity.limit(10); // Cap speed at 10
 
 ---
 
-### dot()
+### [`dot()`](###dot())
 
 Calculate the dot product with another vector
 
@@ -345,7 +345,7 @@ const alignment = velocity.dot(targetDirection);
 
 ---
 
-### cross()
+### [`cross()`](###cross())
 
 Calculate the cross product with another vector (3D)
 
@@ -363,7 +363,7 @@ Calculate the cross product with another vector (3D)
 
 ---
 
-### dist()
+### [`dist()`](###dist())
 
 Calculate the distance to another vector
 
@@ -387,7 +387,7 @@ const distance = player.position.dist(enemy.position);
 
 ---
 
-### distSq()
+### [`distSq()`](###distSq())
 
 Calculate the squared distance to another vector (faster)
 
@@ -413,7 +413,7 @@ if (position.distSq(target) < range * range) {
 
 ---
 
-### heading()
+### [`heading()`](###heading())
 
 Calculate the angle of this vector (2D)
 
@@ -431,7 +431,7 @@ const angle = velocity.heading();
 
 ---
 
-### rotate()
+### [`rotate()`](###rotate())
 
 Rotate this vector by an angle (2D)
 
@@ -455,7 +455,7 @@ velocity.rotate(Math.PI / 4); // Rotate 45 degrees
 
 ---
 
-### angleBetween()
+### [`angleBetween()`](###angleBetween())
 
 Calculate the angle between this vector and another
 
@@ -473,7 +473,7 @@ Calculate the angle between this vector and another
 
 ---
 
-### lerp()
+### [`lerp()`](###lerp())
 
 Linear interpolation to another vector
 
@@ -498,7 +498,7 @@ position.lerp(target, 0.1); // Smooth movement
 
 ---
 
-### reflect()
+### [`reflect()`](###reflect())
 
 Reflect this vector off a surface with the given normal
 
@@ -522,7 +522,7 @@ velocity.reflect(wallNormal); // Bounce off wall
 
 ---
 
-### toArray()
+### [`toArray()`](###toArray())
 
 Convert to array
 
@@ -534,7 +534,7 @@ Convert to array
 
 ---
 
-### toString()
+### [`toString()`](###toString())
 
 Convert to string
 
@@ -552,7 +552,7 @@ console.log(position.toString()); // "Vector(100, 200, 0)"
 
 ---
 
-### equals()
+### [`equals()`](###equals())
 
 Check equality with another vector
 
@@ -572,7 +572,7 @@ Check equality with another vector
 
 ## Static Methods
 
-### Vector.fromAngle()
+### [`Vector.fromAngle()`](###Vector.fromAngle())
 
 Create a vector from an angle (2D)
 
@@ -598,7 +598,7 @@ const velocity = Vector.fromAngle(angle, speed);
 
 ---
 
-### Vector.random2D()
+### [`Vector.random2D()`](###Vector.random2D())
 
 Create a random 2D unit vector
 
@@ -610,7 +610,7 @@ Create a random 2D unit vector
 
 ---
 
-### Vector.add()
+### [`Vector.add()`](###Vector.add())
 
 Add two vectors (static)
 
@@ -629,7 +629,7 @@ Add two vectors (static)
 
 ---
 
-### Vector.sub()
+### [`Vector.sub()`](###Vector.sub())
 
 Subtract two vectors (static)
 
@@ -648,7 +648,7 @@ Subtract two vectors (static)
 
 ---
 
-### Vector.dist()
+### [`Vector.dist()`](###Vector.dist())
 
 Calculate distance between two vectors (static)
 
@@ -667,7 +667,7 @@ Calculate distance between two vectors (static)
 
 ---
 
-### Vector.lerp()
+### [`Vector.lerp()`](###Vector.lerp())
 
 Interpolate between two vectors (static)
 
@@ -687,7 +687,7 @@ Interpolate between two vectors (static)
 
 ---
 
-### Vector.zero()
+### [`Vector.zero()`](###Vector.zero())
 
 Create a zero vector
 
@@ -699,7 +699,7 @@ Create a zero vector
 
 ---
 
-### Vector.one()
+### [`Vector.one()`](###Vector.one())
 
 Create a one vector
 
@@ -711,7 +711,7 @@ Create a one vector
 
 ---
 
-### Vector.up()
+### [`Vector.up()`](###Vector.up())
 
 Get the up direction vector
 
@@ -723,7 +723,7 @@ Get the up direction vector
 
 ---
 
-### Vector.down()
+### [`Vector.down()`](###Vector.down())
 
 Get the down direction vector
 
@@ -735,7 +735,7 @@ Get the down direction vector
 
 ---
 
-### Vector.left()
+### [`Vector.left()`](###Vector.left())
 
 Get the left direction vector
 
@@ -747,7 +747,7 @@ Get the left direction vector
 
 ---
 
-### Vector.right()
+### [`Vector.right()`](###Vector.right())
 
 Get the right direction vector
 
