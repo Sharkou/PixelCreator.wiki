@@ -44,8 +44,6 @@
 ### Environment
 - [Environment](https://github.com/Sharkou/PixelCreator/wiki/Environment)
 
----
-
 ### Editor
 
 ---
