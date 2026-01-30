@@ -156,7 +156,3 @@ Preview the component in the editor
 // Called automatically by the renderer in inspector mode
 camera.getComponent('Camera').preview(camera);
 ```
-
----
-
-© 2026 Pixel Creator 🚀 – [Website](https://pixelcreator.io/) | [GitHub](https://github.com/Sharkou/PixelCreator) | [Wiki](https://github.com/Sharkou/PixelCreator/wiki) | [Contributing](https://github.com/Sharkou/PixelCreator/blob/master/CONTRIBUTING.md) | [Guide](https://github.com/Sharkou/PixelCreator/wiki/Guide) | [Discord](https://discord.gg/X8scDNX) | [License](https://github.com/Sharkou/PixelCreator/blob/master/LICENSE.md)
