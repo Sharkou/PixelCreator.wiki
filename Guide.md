@@ -127,7 +127,7 @@ High-quality assets may be featured.
 
 - 💬 Ask on [Discord](https://discord.gg/X8scDNX)
 - 📃 Check the [Documentation](https://docs.pixelcreator.io)
-- 🎮 Explore [Example](https://pixelcreator.io/examples) projects
+- 🎮 Explore example projects
 - 🐛 Report issues on [GitHub](https://github.com/Sharkou/PixelCreator/issues)
 - 📧 Contact: contact@pixelcreator.io
 
