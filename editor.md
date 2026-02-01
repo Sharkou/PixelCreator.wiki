@@ -1,4 +1,4 @@
-Static class for Monaco code editor management
+Static class for code editor management
 
 ```js
 import { Editor } from '/editor/scripting/editor.js';
