@@ -120,14 +120,8 @@ High-quality assets may be featured.
 
 - 📘 Built-in tutorials
 - 🧪 Example projects
-- 📚 Documentation
-- 💬 Discord community
-
-Links:
-- Documentation: https://docs.pixelcreator.io
-- Discord: https://discord.gg/X8scDNX
-
----
+- 📚 [Documentation](https://docs.pixelcreator.io)
+- 💬 [Discord](https://discord.gg/X8scDNX) community
 
 ## Need Help?
 
