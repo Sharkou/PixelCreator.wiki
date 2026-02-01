@@ -1,6 +1,6 @@
 # Getting Started with Pixel Creator
 
-Welcome to **Pixel Creator** guide! This guide is for creators and users, not engine contributors. If you want to build a game, prototype ideas, or publish a multiplayer experience, you are in the right place.
+Welcome to **Pixel Creator** tutorial! This guide is for creators and users, not engine contributors. If you want to build a game, prototype ideas, or publish a multiplayer experience, you are in the right place.
 
 ---
 
