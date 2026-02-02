@@ -117,11 +117,11 @@ Last height of object being resized
 
 The `Handler` sets up the following canvas event listeners:
 
-### `dragover`
+### [`dragover`](###dragover)
 
 Handles drag-over events on the canvas
 
-### `drop`
+### [`drop`](###drop)
 
 Handles dropping objects onto the canvas. Supports:
 - Primitive shapes (circle, rectangle)
